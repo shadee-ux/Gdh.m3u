@@ -1,0 +1,1633 @@
+#EXTM3U The playlist was created in "IPTV PLAYLIST CHECKER" https://play.google.com/store/apps/details?id=runapp.iptv 
+#EXTINF:-1 tvg-logo="https://jplaygame.com/wp-content/uploads/2020/07/unnamed.jpg" group-title="SPL",M LIVE SPL 02 🇸🇬
+https://tglmp02.akamaized.net/out/v1/06bffdc183074130a6faf73d04502eaa/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1fnKkgw/f1raceinfo.png" group-title="F1 🏎️",18-21 Apr SAUDI ARABIAN GRAND PRIX 2025
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cqbcvgkb83/out/v1/4dbe05ecfb1540448d82d68eeebfbb1c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/XJjvSbx/f1.png" group-title="F1 🏎️",F1 GP 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cqbcvgkb83/out/v1/4dbe05ecfb1540448d82d68eeebfbb1c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/XJjvSbx/f1.png" group-title="F1 🏎️",F1 GP 🇦🇹
+https://viamotionhsi.netplus.ch/live/eds/orf1/browser-dash/orf1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZMbkb0x/formulaegledek.png" group-title="FORMULA E",E-PRIX 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lsdasbvglv/out/v1/bb548a3626cd4708afbb94a58d71dce9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZMbkb0x/formulaegledek.png" group-title="FORMULA E",E-PRIX 🇸🇦
+https://ssc-2-enc.edgenextcdn.net/out/v1/a16db2ec338a445a82d9c541cc9293f9/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZMbkb0x/formulaegledek.png" group-title="FORMULA E",E-PRIX 🇵🇭
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZMbkb0x/formulaegledek.png" group-title="FORMULA E",E-PRIX 🇵🇭
+https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/rkNv7dK/motoraceinfo.png" group-title="MotoGP 🏍️",25-27 Apr 2025 Grand Prix of SPAIN
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f0qvkrra8j/out/v1/f8fa17f087564f51aa4d5c700be43ec4/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NVPBMds/motogepe.png" group-title="MotoGP 🏍️",MotoGP 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f0qvkrra8j/out/v1/f8fa17f087564f51aa4d5c700be43ec4/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NVPBMds/motogepe.png" group-title="MotoGP 🏍️",MotoGP 🇸🇦
+https://ssc-2-enc.edgenextcdn.net/out/v1/a16db2ec338a445a82d9c541cc9293f9/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/h1hp2dj/wesebekraceinfo.png" group-title="WSBK 🏍️",02 - 04 May 2025 Italian Round
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WpXSw5W/wesebek.png" group-title="WSBK 🏍️",WSBK 🇵🇭
+https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZMbkb0x/formulaegledek.png" group-title="FORMULA E",E-PRIX 🇵🇭
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f1Gtx5j/3bbsports1.png" group-title="SPORTS🏅",3BB SPORT 1 🇹🇭
+https://cnt1-streamer18.cdn.3bbtv.com:8443/3bb/live/401/401.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="SPORTS🏅",FANCODE LIVE
+https://a166aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/clients/dash/enc/gdhz5mhnyu/out/v1/fe72171ab2684ab8b9ee3e2ffcc9cff2/cenc.mpd
+#EXTINF:-1 tvg-logo="" group-title=https://i.ibb.co.com/jJxgSC6/adsports1premium.png" group-title="SPORTS🏅SPORTS🏅",TEST LIVEABU DHABI SPORTS PREMIUM 1 🇦🇪
+https://uselector.cdn.intigral-ott.net/ADSP1/ADSP1.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gP8cdjt/adsports2premium.png" group-title="SPORTS🏅",ABU DHABI SPORTS PREMIUM 2 🇦🇪
+https://uselector.cdn.intigral-ott.net/ADSP2/ADSP2.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DD31pjJN/starzplsp.png" group-title="SPORTS🏅",Starzplay Sports 🇦🇪
+https://uselector.cdn.intigral-ott.net/SPZ/SPZ.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9vLdWtm/adsport2.png" group-title="SPORTS🏅",ABU DHABI SPORTS 2 🇦🇪
+https://tr-live-route.adm.tcon.hlit.hvds.tv/Content/Channel/AbuDhabiSportsChannel2/HLS/variant.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9vLdWtm/adsport2.png" group-title="SPORTS🏅",ABU DHABI SPORTS 2 🇦🇪
+https://tr-live-route.adm.tcon.hlit.hvds.tv/Content/Channel/AbuDhabiSportsChannel2/DASH/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/YpQ86Qk/kass1.png" group-title="SPORTS🏅",AL KASS 1 🇶🇦
+https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass1mhu/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/m9WKtjB/kass2.png" group-title="SPORTS🏅",AL KASS 2 🇶🇦
+https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass2hef/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tw6nR1k/kass3.png" group-title="SPORTS🏅",AL KASS 3 🇶🇦
+https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass3vak/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/b2TpfKx/kass4.png" group-title="SPORTS🏅",AL KASS 4 🇶🇦
+https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass4cn/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k57XRqD/kass5.png" group-title="SPORTS🏅",AL KASS 5 🇶🇦
+https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass5nnha/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qdbZgVN/kass6.png" group-title="SPORTS🏅",AL KASS 6 🇶🇦
+https://liveakgr.alkassdigital.net/hls/live/2097037/Alkass6buzay/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dJ8M6jj/a7.png" group-title="SPORTS🏅",ARENA SPORT 7 🇭🇷
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/arena7/default/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DVGVP4n/a8.png" group-title="SPORTS🏅",ARENA SPORT 8 🇭🇷
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/arena8/default/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/g9YZxVC/a9.png" group-title="SPORTS🏅",ARENA SPORT 9 🇭🇷
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/arena9/default/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ChXVZ23/a10.png" group-title="SPORTS🏅",ARENA SPORT 10 🇭🇷
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/arena10/default/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/h2bcqhS/arenasp1sk.png" group-title="SPORTS🏅",Arena Sport 1 🇸🇰
+https://dash2.antik.sk/stream/nvidia_arena_sport1/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/v4pkr0Z/arenasp2sk.png" group-title="SPORTS🏅",Arena Sport 2 🇸🇰
+https://dash2.antik.sk/stream/hisi_as2/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pdX3T4f/bhsports1.png" group-title="SPORTS🏅",BAHRAIN SPORTS 1 🇧🇭
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/K9QkP01/bhsports2.png" group-title="SPORTS🏅",BAHRAIN SPORTS 2 🇧🇭
+https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/d5BSfn9/bande.png" group-title="SPORTS🏅",BAND 🇧🇷
+https://d1r94zrwa3gnlo.cloudfront.net/livestore103/stream/hls/3361/3361.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjJgpfz/bandsports.png" group-title="SPORTS🏅",BANDSPORTS 🇧🇷
+https://d1r94zrwa3gnlo.cloudfront.net/livestore103/stream/hls/290/290.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/X3sY7K1/blrs5int.pnghttps://i.ibb.co.com/d75VShH/daznxbein1.png" group-title="SPORTS🏅SPORTS🏅",Belarus 5 int 🇧🇾beIN Sports 1 🇮🇩
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/3b0660e05eed4d769521eb0275aab3ab/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1XzfTtD/daznxbein2.png" group-title="SPORTS🏅",beIN Sports 2 🇮🇩
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/cfca527d0f16403396a71b2d3d54c32f/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qd5PzZV/daznxbein3.png" group-title="SPORTS🏅",beIN Sports 3 🇮🇩
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/a265695db5cb461095cbfefc02ad793b/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wLGqW0B/bein4.png" group-title="SPORTS🏅",beIN Sports 4 🇮🇩
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/2e55bc8199044c27b1dbb827af65a04f/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Dg0H5Rt/bein5.png" group-title="SPORTS🏅",beIN Sports 5 🇮🇩
+https://d6m3sfa7e58z5.cloudfront.net/out/v1/fe4d00f07e2f43b789102b84b4d243a9/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1XzfTtD/daznxbein2.png" group-title="SPORTS🏅",beIN Sports 2 🇦🇺
+https://a36aivottlinear-a.akamaihd.net/OTTB/syd-nitro/live/clients/dash/enc/6fbnr3ei4b/out/v1/57d2ae96a4cc4230881cd801b389edf6/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qd5PzZV/daznxbein3.png" group-title="SPORTS🏅",beIN Sports 3 🇦🇺
+https://a83aivottlinear-a.akamaihd.net/OTTB/syd-nitro/live/clients/dash/enc/gigxsk0lya/out/v1/df75d887bce4437b8fdf345ae455113b/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/d75VShH/daznxbein1.png" group-title="SPORTS🏅",BEIN SPORTS 1 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/966/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1XzfTtD/daznxbein2.png" group-title="SPORTS🏅",BEIN SPORTS 2 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/970/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qd5PzZV/daznxbein3.png" group-title="SPORTS🏅",BEIN SPORTS 3 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/971/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/s9yfNbx/beinmax5.png" group-title="SPORTS🏅",BEIN SPORTS MAX 5 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/973/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/h864VzZ/beinmax6.png" group-title="SPORTS🏅",BEIN SPORTS MAX 6 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/974/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3sdcSYC/beinmax7.png" group-title="SPORTS🏅",BEIN SPORTS MAX 7 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/975/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Vt4BTkg/beinmax9.png" group-title="SPORTS🏅",BEIN SPORTS MAX 9 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/977/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/sFgSN38/beinmax10.png" group-title="SPORTS🏅",BEIN SPORTS MAX 10 🇫🇷
+https://api-proxad.dc2.oqee.net/playlist/v1/live/978/1/live.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/44jf5LR/beinxtraes.pnghttps://i.ibb.co.com/44jf5LR/beinxtraes.png" group-title="SPORTS🏅SPORTS🏅",BEIN SPORTS XTRA En Español 🇺🇸BEIN SPORTS XTRA En Español 🇺🇸
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/bein-sports-xtra-en-espanol/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/44jf5LR/beinxtraes.png" group-title="SPORTS🏅",BEIN SPORTS XTRA En Español 🇺🇸
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/44jf5LR/beinxtraes.png" group-title="SPORTS🏅",BEIN SPORTS XTRA En Español 🇺🇸
+https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/kmNy2BM/bluezoomf.png" group-title="SPORTS🏅",bluezoom F
+https://viamotionhsi.netplus.ch/live/eds/bluezoomfr/browser-dash/bluezoomfr.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gWdnCyL/combate.png" group-title="SPORTS🏅",COMBATE 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash-sd/enc/pnoezm0hdm/out/v1/c0799e07438e472ab16900bb4224f1bd/cenc-sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gWdnCyL/combate.png" group-title="SPORTS🏅",COMBATE 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ocdmtrviru/out/v1/e1732a27283d45d1b2de0c220e0ca62f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vL0VSmb/ctsport.png" group-title="SPORTS🏅",ČT Sport 🇸🇰
+https://dash2.antik.sk/stream/nvidia_ct_sport/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/j3jpW0X/2k24dazn1.png" group-title="SPORTS🏅",DAZN 1 🇩🇪
+https://a122aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/k2dcwnlpgr/out/v1/0502dc73a24b43a79c042bf2d14f6b84/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Z2nfLbq/2k24dazn2.png" group-title="SPORTS🏅",DAZN 2 🇩🇪
+https://a151aivottlinear-a.akamaihd.net/OTTB/fra-nitro/live/clients/dash/enc/wdxmrxkd70/out/v1/3b94f689049a43d082648d093a77f5f8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/j3jpW0X/2k24dazn1.png" group-title="SPORTS🏅",DAZN 1 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/bmnelo5c7a/out/v1/3ce2cdc4589f46189322bd3717c77957/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Z2nfLbq/2k24dazn2.png" group-title="SPORTS🏅",DAZN 2 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/xnk4m9bnxt/out/v1/4ced7b7329a54652b9bb0521ed38bd4d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1ZVpRKs/2k24dazn3.pnghttps://i.ibb.co.com/5h9wVPj/2k24dazn4.pnghttps://i.ibb.co.com/Sf4tvWw/daznf1.png" group-title="SPORTS🏅SPORTS🏅SPORTS🏅",DAZN 3 🇪🇸DAZN 4 🇪🇸DAZN F1 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/cqbcvgkb83/out/v1/4dbe05ecfb1540448d82d68eeebfbb1c/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/QnR3JYY/daznlaliga.png" group-title="SPORTS🏅",DAZN LaLiga 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wjgklbtvhh/out/v1/659736a1e24c40e4865a80ffd75e7de7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/QnR3JYY/daznlaliga.png" group-title="SPORTS🏅",DAZN LaLiga 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/yasjqprt7n/out/v1/8086df78d3ce479e8e375147f72942c6/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DLK0y9f/dazncombat.png" group-title="SPORTS🏅",DAZN COMBAT
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-502/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DLK0y9f/dazncombat.png" group-title="SPORTS🏅",DAZN COMBAT
+https://rakutenaa-dazn-combat-rakuten-kcybm.amagi.tv/playlist/rakutenAA-dazn-combat-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tJP1cxn/daznfastplus.png" group-title="SPORTS🏅",DAZN FAST+
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-504/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bFYHxJf/dazngolf.png" group-title="SPORTS🏅",DAZN PGA TOUR
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-505/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k9D3yrF/daznrise.png" group-title="SPORTS🏅",DAZN RISE
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-501/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k9D3yrF/daznrise.png" group-title="SPORTS🏅",DAZN RISE
+https://ac-003.live.p7s1video.net/4a37da02/t_003/dazn-rise-hd/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vB6Fqrw/daznwomensfootball.png" group-title="SPORTS🏅",DAZN WOMEN'S FOOTBALL
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-503/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3yfN6Ht/aclcornhole.png" group-title="SPORTS🏅",DAZN x ACL ******** TV
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-508/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/5BcTwgv/lacrossetv.png" group-title="SPORTS🏅",DAZN x Lacrosse TV
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-510/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/n6RzX8L/daznmatchroom.png" group-title="SPORTS🏅",DAZN x matchroom.
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-515/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KK36zwX/motoamerica.png" group-title="SPORTS🏅",DAZN x Moto America TV
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-507/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r5B1fx1/daznpll.png" group-title="SPORTS🏅",DAZN x PLL
+https://dck-ac-live.cdn.indazn.com/dash/dazn-linear-521/stream.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/BGSvPQ8/dfbplay.png" group-title="SPORTS🏅",DFB Play TV
+https://jmp2.uk/sam-GB26000118T.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dmsK66h/dubaisp1.png" group-title="SPORTS🏅",DUBAI SPORTS 1 🇦🇪
+https://dmidspta.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9rnxSWT/dubaisp2.png" group-title="SPORTS🏅",DUBAI SPORTS 2 🇦🇪
+https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/93n8P7y/dubaisp3.png" group-title="SPORTS🏅",DUBAI SPORTS 3 🇦🇪
+https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/K0XRbdr/espn2cl.png" group-title="SPORTS🏅",ESPN 2 🇨🇴
+https://covoslivechannels2dash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(ESPN_2_HD)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/LNQtJjG/espn3cl.png" group-title="SPORTS🏅",ESPN 3 🇨🇴
+https://covoslivechannels2dash.clarovideo.com/Content/DASH_DASH_FK/Live/channel(ESPN_3_HD)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4f70pMW/espn5.png" group-title="SPORTS🏅",ESPN 5 🇨🇴
+https://covoslivechannels2dash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(FOX_SPORTS_HD)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2MJNnh2/espn7.png" group-title="SPORTS🏅",ESPN 7 🇨🇴
+https://covoslivechannels2dash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(FOX_SPORTS2_HD)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/GvptYtb/espn1cl.png" group-title="SPORTS🏅",ESPN 🇲🇽
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/ESPN-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/K0XRbdr/espn2cl.png" group-title="SPORTS🏅",ESPN 2 🇲🇽
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/ESPN-2-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Qk3G5k3/eurosp1.png" group-title="SPORTS🏅",EUROSPORT 1 🇫🇷
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/crenwml9jf/out/v1/09518f97387b4ea5a69279a1aa1daf0a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZcRh80Q/eurosp2.png" group-title="SPORTS🏅",EUROSPORT 2 🇫🇷
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/at8teepvrn/out/v1/ab8d59a847f046c88f07a7f3d115d7fe/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Qk3G5k3/eurosp1.pnghttps://i.ibb.co.com/ZcRh80Q/eurosp2.pnghttps://i.ibb.co.com/Qk3G5k3/eurosp1.png" group-title="SPORTS🏅SPORTS🏅SPORTS🏅",EUROSPORT 1 🇳🇱EUROSPORT 2 🇳🇱EUROSPORT 1 🇸🇰
+https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZcRh80Q/eurosp2.png" group-title="SPORTS🏅",EUROSPORT 2 🇸🇰
+https://dash2.antik.sk/stream/nvidia_eurosport2/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.pnghttps://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅SPORTS🏅",FIFA+ 🌏FIFA+ 🇦🇹
+https://jmp2.uk/sam-ATBA3300007PT.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇨🇦
+https://jmp2.uk/sam-CABD1200008JG.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇨🇭
+https://jmp2.uk/sam-CHBA3300010UC.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇩🇪
+https://jmp2.uk/sam-DEBA3300019EB.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇪🇸
+https://jmp2.uk/sam-ESBC2700009B4.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇫🇷
+https://jmp2.uk/sam-FRBA3300037Y7.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇬🇧
+https://jmp2.uk/sam-GBBD1100008YW.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇮🇳
+https://jmp2.uk/sam-INBA5100009V3.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇮🇹
+https://jmp2.uk/sam-ITBD1000002HF.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HK0Nf10/fifaplus.png" group-title="SPORTS🏅",FIFA+ 🇺🇸
+https://jmp2.uk/sam-USBD12000255B.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hR4sP1Dp/fbox.png" group-title="SPORTS🏅",FIGHT BOX
+https://neacdnpop3-edge02.aws.playco.com/live/eds/FightBox/DASH/FightBox.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R9NWLrR/fightsports.pnghttps://i.ibb.co.com/R9NWLrR/fightsports.png" group-title="SPORTS🏅SPORTS🏅",FIGHT SPORTS 🇺🇸FIGHT SPORTS 🇺🇸
+https://fta2-cdn-flr.visionplus.id/out/v1/73b7057c72da4615888a11b02a6cbb3c/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R9NWLrR/fightsports.png" group-title="SPORTS🏅",FIGHT SPORTS 🇺🇸
+http://op-group1-swiftservehd-1.dens.tv/h/h05/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=FIGHT_SPORTS_HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/C8bfYcN/foxsp2ar.png" group-title="SPORTS🏅",FOX SPORTS 2 🇦🇷
+https://cdn.trimi.com.ar/live/sm-live/FOX_SPORTS_2/sa_live_dash/FOX_SPORTS_2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2yrhwyr/foxsp3ar.png" group-title="SPORTS🏅",FOX SPORTS 3 🇦🇷
+https://cdn.trimi.com.ar/live/sm-live/FOX_SPORTS_3_BACKUP/sa_live_dash/FOX_SPORTS_3_BACKUP.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4s30xbj/fxspmx.png" group-title="SPORTS🏅",FOX SPORTS 🇲🇽
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fvP8vKX/fxsp2mx.png" group-title="SPORTS🏅",FOX SPORTS 2 🇲🇽
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7CNg8HK/fxsp3mx.png" group-title="SPORTS🏅",FOX SPORTS 3 🇲🇽
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0mB2ZHs/fxsppremmx.png" group-title="SPORTS🏅",FOX SPORTS PREMIUM 🇲🇽
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4s30xbj/fxspmx.png" group-title="SPORTS🏅",FOX SPORTS 🇲🇽 🟡
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/oboxe53wyo/out/v1/f7892a9d706d419a846d738fa22ea33e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fvP8vKX/fxsp2mx.png" group-title="SPORTS🏅",FOX SPORTS 2 🇲🇽 🟡
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/tepjqej1ys/out/v1/c9c9159baee749a19612b1598495859a/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7CNg8HK/fxsp3mx.png" group-title="SPORTS🏅",FOX SPORTS 3 🇲🇽 🟡
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/wybgz0orr8/out/v1/2f6d1612abd44f5883917f8a585b955f/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0mB2ZHs/fxsppremmx.png" group-title="SPORTS🏅",FOX SPORTS PREMIUM 🇲🇽 🟡
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0mB2ZHs/fxsppremmx.png" group-title="SPORTS🏅",FS PREMIUM 🇲🇽 🟢
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/FOX-SPORTS-PREMIUM-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4s30xbj/fxspmx.pnghttps://i.ibb.co.com/fvP8vKX/fxsp2mx.png" group-title="SPORTS🏅SPORTS🏅",FOX SPORTS 🇲🇽FOX SPORTS 2 🇲🇽
+https://covoslivechannels2dash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(FOXSP2MXHD)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7CNg8HK/fxsp3mx.png" group-title="SPORTS🏅",FOX SPORTS 3 🇲🇽
+https://covoslivechannels2dash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(FOXSP3MXHD)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JWYjRrF/fs1.png" group-title="SPORTS🏅",FOX SPORTS 1 🇺🇸
+https://cors-proxy.cooks.fyi/https://cdn-ec-chi-351.linear-tve-abrn-pil.top.comcast.net/FS1HD_HD_TVE_24912_0_6246274961726988163.mpd?trred=false
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pwRPZLw/fs2.png" group-title="SPORTS🏅",FOX SPORTS 2 🇺🇸
+https://cors-proxy.cooks.fyi/https://cdn-ec-chi-351.linear-tve-abrn-pil.top.comcast.net/FS2_HD_TVE_23172_0_9112589095069127163.mpd?trred=false
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Md2qy9/fubosp.png" group-title="SPORTS🏅",FUBO SPORTS 1
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/3b7qwiqzk3/out/v1/9f14895badca43e6a716db021dcd0c31/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Md2qy9/fubosp.png" group-title="SPORTS🏅",FUBO SPORTS 2
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/uiffe4jhf0/out/v1/3534efafca8c4815adbb4d2e9a1fe003/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JQXQfyq/go3sportopen.png" group-title="SPORTS🏅",GO3 Sport OPEN 🇱🇹
+https://tr.live.cdn.cgates.lt/live/dash/561402/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JWWm3rrK/gp1.png" group-title="SPORTS🏅",GP1TV
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/GP1TV/default/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hBDRkbp/hboxing.png" group-title="SPORTS🏅",HBO BOXING 🇺🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/9a6uh9e0rz/out/v1/4ca8071b437142ffb1bea21340b0ba05/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hBDRkbp/hboxing.png" group-title="SPORTS🏅",HBO BOXING 🇺🇸
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/9a6uh9e0rz/out/v1/4ca8071b437142ffb1bea21340b0ba05/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Qn8zjhn/jojsport.png" group-title="SPORTS🏅",JOJ Šport 🇸🇰
+https://dash2.antik.sk/stream/nvidia_joj_sport/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vCJkd04n/kwtsport.png" group-title="SPORTS🏅",KUWAIT SPORT 🇰🇼
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z6xNS8T/laligatv.png" group-title="SPORTS🏅",LaLiga
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wjgklbtvhh/out/v1/659736a1e24c40e4865a80ffd75e7de7/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z6xNS8T/laligatv.png" group-title="SPORTS🏅",LaLiga TV 🇬🇧
+https://a166aivottlinear-a.akamaihd.net/OTTB/dub-nitro/live/clients/dash/enc/k0duzgfejg/out/v1/70a50b1bda944628b8e7e66ab4069419/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z6xNS8T/laligatv.png" group-title="SPORTS🏅",LaLiga TV 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/k0duzgfejg/out/v1/70a50b1bda944628b8e7e66ab4069419/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VMRvMyS/laligatvhyperm.png" group-title="SPORTS🏅",LaLiga TV HYPERMOTION 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/tu06vubgf9/out/v1/7668f47d28e345979c072e361f3d3ce3/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VMRvMyS/laligatvhyperm.png" group-title="SPORTS🏅",LaLiga TV HYPERMOTION 2 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/woujvkfnmn/out/v1/141b52f08a1e4e97850219729ee48dc8/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VMRvMyS/laligatvhyperm.png" group-title="SPORTS🏅",LaLiga TV HYPERMOTION 3 🇪🇸
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/ry1hll2vi2/out/v1/7597903045b6429d8c9ef041b2ad9d98/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wpWgysT/lequipelive1.png" group-title="SPORTS🏅",L'Equipe Live 1 🇫🇷
+https://d3awaj0f2u3w26.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gy7euubgydp20-ssai-prd/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RgnLvZt/lequipelive2.png" group-title="SPORTS🏅",L'Equipe Live 2 🇫🇷
+https://d2l55nvfkhk4sg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jg7go1lqzgpny-ssai-prd/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/6HMSwdy/matchpremier.pnghttps://i.ibb.co.com/wFBz5CtF/maxsp1.png" group-title="SPORTS🏅SPORTS🏅",MATCH! PREMIERE 🇷🇺MAX SPORT 1 🇭🇷
+https://bpcdnmanprod.nexttv.ht.hr/bpk-tv/MAXSport1/default/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mXYgbDP/mutv.png" group-title="SPORTS🏅",MU TV
+https://bcovlive-a.akamaihd.net/r2d2c4ca5bf57456fb1d16255c1a535c8/eu-west-1/6058004203001/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/s9NDZSK/nbatv.pnghttps://i.ibb.co.com/s9NDZSK/nbatv.pnghttps://i.ibb.co.com/Rykhd2s/nbcgolf.png" group-title="SPORTS🏅SPORTS🏅SPORTS🏅",NBA TV 🇺🇸 🇧🇷NBA TV 🇺🇸 🇵🇭NBC GOLF CHANNEL 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(golf)/master.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="SPORTS🏅",GOLF PASS 🇺🇸
+https://cfrt.stream.peacocktv.com/Content/CMAF_CTR-4s-v2/Live/channel(vc124phhny)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pf4SxjC/knbc.png" group-title="SPORTS🏅",NBC4 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(knbc)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/T4dqdwR/nbcsp.png" group-title="SPORTS🏅",NBC SPORTS 🇺🇸
+https://cfrt.stream.peacocktv.com/Content/CMAF_CTR-4s/Live/channel(vc122ycnuy)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/GRZ1Myy/nfl.png" group-title="SPORTS🏅",NFL 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_CTR-4s-v2/Live/channel(lc107a1ddy)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/GRZ1Myy/nfl.png" group-title="SPORTS🏅",NFL 🇺🇸
+https://cfrt.stream.peacocktv.com/Content/CMAF_CTR-4s/Live/channel(lc107a1ddy)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/GRZ1Myy/nfl.png" group-title="SPORTS🏅",NFL NETWORK 🇺🇸
+https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/grfgykc72o/out/v1/3b99d95f4ec44db180e4016db60d82ea/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/56y8MCX/novasport1.png" group-title="SPORTS🏅",Nova Sport 1 🇸🇰
+https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/QQ8zfv4/novasport2.png" group-title="SPORTS🏅",Nova Sport 2 🇸🇰
+https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1Yq6Kvjx/omansport.png" group-title="SPORTS🏅",OMAN SPORT 🇴🇲
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7pX36kV/onesports.png" group-title="SPORTS🏅",One Sports 🇵🇭
+https://qp-pldt-live-grp-07-prod.akamaized.net/out/u/cg_onesports_hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7pX36kV/onesports.png" group-title="SPORTS🏅",One Sports+ 🇵🇭
+https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_onesportsplus_hd1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G36yFmn/orfsportplusat.png" group-title="SPORTS🏅",ORF SPORT+ 🇦🇹
+https://ac-003.live.p7s1video.net/c8f927b4/t_003/orf-sport-plus-at/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7kzd01H/peacock.png" group-title="SPORTS🏅",Peacock PL TV 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_CTR-4s/Live/channel(vc1021n07j)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7kzd01H/peacock.png" group-title="SPORTS🏅",Peacock PL TV 🇺🇸
+https://cfrt.stream.peacocktv.com/Content/CMAF_CTR-4s-v2/Live/channel(vc1021n07j)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/4zkafrcxji/out/v1/810ebca1aff0443da717da4acdeda158/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 2 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/pgub1bh7o9/out/v1/7a59226197644bfaa2b00f488bd95288/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 3 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/8ci7l7dt0d/out/v1/98fe69f2cdc041388004305e63353268/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 4 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zytzybatcd/out/v1/4e59aa00f6784bb98170741d40b33e3e/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 5 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/j4y12ucrx0/out/v1/9135597c4400465e9e752dc32de587fd/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 6 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/cydwktwhqj/out/v1/c6e2919fe4e04a73935691f8284a4afe/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 7 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/wczqphrl5k/out/v1/7a20b4be236a4a9484fdf5cdfcbe79d5/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F0jTVwQ/premierebr.png" group-title="SPORTS🏅",PREMIERE 8 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dabubydklo/out/v1/c272f10312ac4e81bcf2183509703dd1/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nMD4J2s/premsports.png" group-title="SPORTS🏅",Premier Sports 1 🇵🇭
+https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_premiersports_hd1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KrPbJb7/premsports2.png" group-title="SPORTS🏅",Premier Sports 2 🇵🇭
+https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_premiertennishd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/XxnSjG9S/premfoot.png" group-title="SPORTS🏅",Premier Sports 3 🇵🇭
+http://143.44.136.110:6910/001/2/ch00000090990000001127/manifest.mpd?virtualDomain=001.live_hls.zte.com
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bJRhvCM/premiersports2.png" group-title="SPORTS🏅",Premier Sports 2
+https://otte.live.fly.ww.aiv-cdn.net/DUB/clients/dash/enc/4ohdtliaqd/out/v1/ff49de73ee8046ae968ee8aadd7867c1/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R7km87W/psjtv.png" group-title="SPORTS🏅",PSJ TV 🇮🇩
+https://play.accolamedia.id/accola/psj.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bHkqL9p/rallytv.png" group-title="SPORTS🏅",RALLY TV 🟠
+https://freqsyndlin.rally.tv/583/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bHkqL9p/rallytv.png" group-title="SPORTS🏅",RALLY TV
+https://dms.redbull.tv/v5/destination/rallytv/07f960dc-fd36-466c-971f-64a597518b83/personal_computer/http/us/en_US/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DpW536k/realmadridtv.png" group-title="SPORTS🏅",Real Madrid TV 🇪🇸
+https://live-manifest.production-public.tubi.io/live/08bf183c-0d2b-405a-b31b-e30f758e5f32/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qkh570c/redbulltv.png" group-title="SPORTS🏅",REDBULL TV 🌏
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qkh570c/redbulltv.png" group-title="SPORTS🏅",REDBULL TV 🌏
+https://db38umy8gexon.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-f561zwy85csh9/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZWbsXFL/rtlsports.png" group-title="SPORTS🏅",RTL club 🇧🇪
+https://live-video.dpgmedia.net/f1d26a28c95485cc/out/v1/6810477d8b1b4e458506df3803486870/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NK4jLvM/rtl.png" group-title="SPORTS🏅",RTL 🇩🇪
+https://pnowlive-a.akamaized.net/live/rtlhd/dash/rtlhd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vBJp5Jp/rtvsport.png" group-title="SPORTS🏅",RTVS ŠPORT 🇸🇰
+https://dash2.antik.sk/stream/nvidia_rtvs_sport/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k9cBqnw/sat1.png" group-title="SPORTS🏅",Sat.1 🇩🇪
+https://p7s1-live-009-prod.akamaized.net/27a90190/t_009/sat1-de-hd/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k9cBqnw/sat1.png" group-title="SPORTS🏅",Sat.1 🇩🇪
+https://ac-009.live.p7s1video.net/27a90190/t_009/sat1-de-hd/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k9cBqnw/sat1.png" group-title="SPORTS🏅",Sat.1 🇦🇹
+https://ac-001.live.p7s1video.net/a30b657a/t_001/sat1-at/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/840TCH2j/sjsports.png" group-title="SPORTS🏅",SHARJAH SPORTS 🇦🇪
+https://svs.itworkscdn.net/smc4sportslive/smc4.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fNMWBhJ/skysprtmx.png" group-title="SPORTS🏅",SKY LIVE 1 🇲🇽
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/SKY-LIVE-EVENT-1-HD/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fNMWBhJ/skysprtmx.png" group-title="SPORTS🏅",SKY LIVE 2 🇲🇽
+https://aka-live1-ott.izzigo.tv/5/out/u/dash/SKY-LIVE-EVENT-2-HD/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fNMWBhJ/skysprtmx.png" group-title="SPORTS🏅",SKY LIVE 3 🇲🇽
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/SKY-LIVE-EVENT-3-HD/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fNMWBhJ/skysprtmx.png" group-title="SPORTS🏅",SKY LIVE 4 🇲🇽
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/SKY-LIVE-EVENT-4-HD/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fNMWBhJ/skysprtmx.png" group-title="SPORTS🏅",SKY LIVE 5 🇲🇽
+https://aka-live1-ott.izzigo.tv/2/out/u/dash/SKY-LIVE-EVENT-5-HD/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fNMWBhJ/skysprtmx.png" group-title="SPORTS🏅",SKY LIVE 6 🇲🇽
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/SKY-LIVE-EVENT-6-HD/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fNMWBhJ/skysprtmx.png" group-title="SPORTS🏅",SKY LIVE 7 🇲🇽
+https://aka-live1-ott.izzigo.tv/5/out/u/dash/SKY-LIVE-EVENT-7-HD/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2Fx3C7f/snpacific.pnghttps://i.ibb.co.com/17Mb1mt/snwest.pnghttps://i.ibb.co.com/HNW9Fmp/snworld.png" group-title="SPORTS🏅SPORTS🏅SPORTS🏅",SN Pacific 🇨🇦SN West 🇨🇦SN World 🇨🇦
+https://live-d-02-rogers-uw-prd.akamaized.net/out/v1/r-prd/ch-07-prd-r-v2/dash-ch-07-prd-r-hd/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/thFkNxM/soccerch.png" group-title="SPORTS🏅",SOCCER CHANNEL 🇮🇩
+https://d2xz2v5wuvgur6.cloudfront.net/out/v1/63c0da12bb4d48afbaf053f51dff2353/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Y38p1RN/sport1.png" group-title="SPORTS🏅",Sport1 🇸🇰
+https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/grzt3pV/sport2.png" group-title="SPORTS🏅",Sport2 🇸🇰
+https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/L5Zjq1f/sport1de.png" group-title="SPORTS🏅",SPORT1 HD 🇩🇪
+https://viamotionhsi.netplus.ch/live/eds/sport1/browser-dash/sport1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/L5Zjq1f/sport1de.png" group-title="SPORTS🏅",SPORT1 HD 🇩🇪
+https://ac-009.live.p7s1video.net/181aa0bf/t_009/sport1-de/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/L5Zjq1f/sport1de.png" group-title="SPORTS🏅",SPORT1 HD 🇩🇪
+https://p7s1-live-009-prod.akamaized.net/3840da06/t_009/sport1-de-hd/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/rdfyH83/sport1plushd.pnghttps://i.ibb.co.com/h2bTGxV/sport1lt.png" group-title="SPORTS🏅SPORTS🏅",SPORT1+ HD 🇩🇪SPORT 1 🇱🇹
+https://tr.live.cdn.cgates.lt/live/dash/560210/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xqFWWsq/sport1bltc.png" group-title="SPORTS🏅",SPORT 1 BALTIC
+https://tr.live.cdn.cgates.lt/live/dash/561204/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xmWdBPK/sport2bltc.png" group-title="SPORTS🏅",SPORT 2 BALTIC
+https://tr.live.cdn.cgates.lt/live/dash/561209/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/MsjzxfX/sport4.png" group-title="SPORTS🏅",SPORT 4
+https://tr.live.cdn.cgates.lt/live/dash/561202/index.mpd
+#EXTINF:-1 group-title="SPORTS🏅",ONE-1
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/one_1/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",ONE-2
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/one_2/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",SPORT-5
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/sport_5/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",SPORT-5-4k
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/sport_5_4k/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",SPORT-5-gold
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/sport_5_gold/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",SPORT-5-live
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/sport_5_live/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",SPORT-5-plus
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/sport_5_plus/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",SPORT-5-stars
+https://d1zqtf09wb8nt5.cloudfront.net/livedash/oil/freetv/live/sport_5_starz/live.livx
+#EXTINF:-1 group-title="SPORTS🏅",Zero 1
+https://cdn-seachange-prod-01.vos360.video/Content/DASH/Live/channel(b3278dd9-ffd3-cfcc-f35b-fdbfeb006100)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/XthghZr/sportv.png" group-title="SPORTS🏅",SPORTV 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/xdqmuwudcl/out/v1/e073926698c44c4cae9e8e7510cc5836/cenc-sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VNdT7qg/sportv2.png" group-title="SPORTS🏅",SPORTV2 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/gxxj3snihc/out/v1/253a523ce23e4646a8af55e2ea9e365f/cenc-sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bKFPjGM/sportv3.png" group-title="SPORTS🏅",SPORTV3 🇧🇷
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/hdjoqksgtf/out/v1/f3e3b9eeb94e4b96ad3f214603ff261b/cenc-sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zr3KPMd/sportstars.png" group-title="SPORTS🏅",SPORTSTARS 🇮🇩
+https://d2tjypxxy769fn.cloudfront.net/out/v1/89a6e4261cd7470f83e5869e90440cff/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fHyGqxZ/sportstars2.png" group-title="SPORTS🏅",SPORTSTARS 2 🇮🇩
+https://d3b0v7fggu5zwm.cloudfront.net/out/v1/d2c68a3dfb644808b416bd90dcc92d5f/index.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="SPORTS🏅",SPORTSTARS 4 🇮🇩
+https://d2xz2v5wuvgur6.cloudfront.net/out/v1/2fcc58ccec8c45e9aa094fb980eb642d/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Q5vVhy/sportitaliaplus.png" group-title="SPORTS🏅",SPORTITALIA PLUS 🇮🇹
+https://di-kzbhv8pw.vo.lswcdn.net/sportitalia/sihd/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Q5vVhy/sportitaliaplus.png" group-title="SPORTS🏅",SPORTITALIA PLUS 🇮🇹
+https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/amRdirect/ads_pod_type=playerpage_midroll&ads_env=prod&ads_ppid=&ads_rtvid=271861&ads_streaming_id=4f185419-74f6-4564-8ea9-4cdc60746e2f&ads_amagi_channel=781&ads_device_type=web&ads_device_model=&ads_device_year=&ads_player_width=&ads_rtv_content_language=ita&ads_market=it&ads_rtv_content_id=3741&ads_device_make=&ads_user_type=visitor&ads_content_classification=6&ads_gdpr_consent=&ads_device_lmt=1&ads_player_height=&uid=1gnmqg5gu-qsvc-bfo-gaq3-3dgjgexshpe/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Q5vVhy/sportitaliaplus.png" group-title="SPORTS🏅",Si Solo Calcio 🇮🇹
+https://di-kzbhv8pw.vo.lswcdn.net/sportitalia/sisolocalcio.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7Q5vVhy/sportitaliaplus.png" group-title="SPORTS🏅",Si Solo Calcio 🇮🇹
+https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title=" group-title="SPORTS🏅",SOLAR SPORTS
+http://143.44.136.110:6910/001/2/ch00000090990000001081/manifest.mpd?virtualDomain=001.live_hls.zte.com
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wRWZkWs/spotv.png" group-title="SPORTS🏅",SPOTV 🇮🇩
+https://d3b0v7fggu5zwm.cloudfront.net/out/v1/b4814ae93ca84dd3bb5b0aff76ca263f/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZM8qx15/spotv2.png" group-title="SPORTS🏅",SPOTV 2 🇮🇩
+https://d2tjypxxy769fn.cloudfront.net/out/v1/46d9cf39b9a84183b8d5022ac8f4bc41/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wRWZkWs/spotv.png" group-title="SPORTS🏅",SPOTV 🇲🇾
+https://unifi-live10.secureswiftcontent.com/UnifiHD/live10.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZM8qx15/spotv2.png" group-title="SPORTS🏅",SPOTV 2 🇲🇾
+https://unifi-live10.secureswiftcontent.com/UnifiHD/live05.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wRWZkWs/spotv.png" group-title="SPORTS🏅",SPOTV 🇵🇭
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZM8qx15/spotv2.png" group-title="SPORTS🏅",SPOTV 2 🇵🇭
+https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_spotv2hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G37Y21X/ssc1.png" group-title="SPORTS🏅",SSC 1 🇸🇦
+https://ssc-1-enc.edgenextcdn.net/out/v1/c696e4819b55414388a1a487e8a45ca1/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/CWX5CS0/ssc2.png" group-title="SPORTS🏅",SSC 2 🇸🇦
+https://ssc-2-enc.edgenextcdn.net/out/v1/a16db2ec338a445a82d9c541cc9293f9/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NFFC4H1/ssc3.png" group-title="SPORTS🏅",SSC 3 🇸🇦
+https://ssc-3-enc.edgenextcdn.net/out/v1/42e86125555242aaa2a12056832e7814/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dJgN1sM/ssc4.png" group-title="SPORTS🏅",SSC 4 🇸🇦
+https://ssc-4-enc.edgenextcdn.net/out/v1/5267ea5772874b0db24559d643eaad93/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0fqW5S8/ssc5.png" group-title="SPORTS🏅",SSC 5 🇸🇦
+https://ssc-5-enc.edgenextcdn.net/out/v1/99289eac5a7b4319905da595afbd792b/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G37Y21X/ssc1.png" group-title="SPORTS🏅",🇸🇦 SSC 1
+https://ssc1-ak.akamaized.net/out/v1/c696e4819b55414388a1a487e8a45ca1/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/CWX5CS0/ssc2.png" group-title="SPORTS🏅",🇸🇦 SSC 2
+https://ssc2-ak.akamaized.net/out/v1/a16db2ec338a445a82d9c541cc9293f9/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NFFC4H1/ssc3.png" group-title="SPORTS🏅",🇸🇦 SSC 3
+https://ssc3-ak.akamaized.net/out/v1/42e86125555242aaa2a12056832e7814/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dJgN1sM/ssc4.png" group-title="SPORTS🏅",🇸🇦 SSC 4
+https://ssc4-ak.akamaized.net/out/v1/5267ea5772874b0db24559d643eaad93/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0fqW5S8/ssc5.png" group-title="SPORTS🏅",🇸🇦 SSC 5
+https://ssc5-ak.akamaized.net/out/v1/99289eac5a7b4319905da595afbd792b/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0fqW5S8/ssc5.png" group-title="SPORTS🏅",🇸🇦 SSC 5 4K
+https://4k-event2-new-25fps-enc.edgenextcdn.net/out/v1/c40564684d074b29a21efcf70725df3c/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1dZ4X7W/sscxtr1.png" group-title="SPORTS🏅",SSC EXTRA 1 🇸🇦
+https://ssc-extra-1-enc.edgenextcdn.net/out/v1/647c58693f1d46af92bd7e69f17912cb/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HxxxtLh/sscxtr2.png" group-title="SPORTS🏅",SSC EXTRA 2 🇸🇦
+https://ssc-extra-2-enc.edgenextcdn.net/out/v1/8b70de2b70d447ba8a7450ba90926a2d/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/j3XSf9t/sscxtr3.png" group-title="SPORTS🏅",SSC EXTRA 3 🇸🇦
+https://ssc-extra3-enc.edgenextcdn.net/out/v1/8f1c6c3f05ef4284a64b342891bd85ae/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Q9f1n1D/sscnews.png" group-title="SPORTS🏅",SSC NEWS 🇸🇦
+https://ssc-news-live-enc.edgenextcdn.net/out/v1/ef466f43623c4bbaa3f905b566ec35ea/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/yQ9x6Jj/t2tennisch.png" group-title="SPORTS🏅",T2 Tennis Channel
+https://d3qg0hadt0dkov.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3sfgyrfz9zduo-prod/amgtennisus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VtGXRXq/tapsports.png" group-title="SPORTS🏅",Tap Sports 🇵🇭
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_tapsports.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mbwFfNY/tdp.png" group-title="SPORTS🏅",TDP 🇪🇸
+https://d2a02gfcid1k4a.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-clihr3vf54f9j/Teledeporte_ES.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0GVvr3y/tigosports.png" group-title="SPORTS🏅",TIGGO SPORT 🇬🇹
+https://cnm-tsl.otteravision.com/cnm/tsl/tsl.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/kqXTRqF/tntsp1.png" group-title="SPORTS🏅",TNT SPORTS 🇧🇷
+https://a89aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash-sd/enc/f1uphfxcmf/out/v1/5d56546f1b4c43d1961e6e80c0ef0868/cenc-sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/kqXTRqF/tntsp1.png" group-title="SPORTS🏅",TNT SPORTS 1 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wf8usag51e/out/v1/bd3b0c314fff4bb1ab4693358f3cd2d3/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ftMYw1j/tntsp2.png" group-title="SPORTS🏅",TNT SPORTS 2 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/f0qvkrra8j/out/v1/f8fa17f087564f51aa4d5c700be43ec4/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/sQwLrNy/tntsp3.png" group-title="SPORTS🏅",TNT SPORTS 3 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lsdasbvglv/out/v1/bb548a3626cd4708afbb94a58d71dce9/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/cwc9MzW/tntsp4.png" group-title="SPORTS🏅",TNT SPORTS 4 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/i2pcjr4pe5/out/v1/912e9db56d75403b8a9ac0a719110f36/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z7Vg6tQ/tntsp5.png" group-title="SPORTS🏅",TNT SPORTS 5 🇬🇧
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/gesdwrdncn/out/v1/79e752f1eccd4e18b6a8904a0bc01f2d/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HYzgFbZ/tsn1.png" group-title="SPORTS🏅",TSN 1 🇨🇦
+https://live-cito.9c9media.ca/e6355057b4828b7b44134a35c3899ae7876f9ce91738223229770/f/tsn1/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/5r1nzp5/tsn2.png" group-title="SPORTS🏅",TSN 2 🇨🇦
+https://live-cito.9c9media.ca/0947ad1fd5b8c6098a9e60f3c27b87d2e42ba5571738223303096/f/tsn2/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r6FWmrW/tsn3.png" group-title="SPORTS🏅",TSN 3 🇨🇦
+https://live-cito.9c9media.ca/0327565ea922ea2b67e74415fad16c7480c3fe4c1738223326649/f/tsn3/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/PxGj1GQ/tsn4.png" group-title="SPORTS🏅",TSN 4 🇨🇦
+https://live-cito.9c9media.ca/9b36454b2e12f9448e4b274dae09afaf77de7f3d1738223354269/f/tsn4/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F4dfsDM/tsn5.png" group-title="SPORTS🏅",TSN 5 🇨🇦
+https://live-cito.9c9media.ca/d4394f4d0bffe46942a2afeacbf27958d914e2051738223371866/f/tsn5/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HYzgFbZ/tsn1.png" group-title="SPORTS🏅",TSN 1 🇨🇦
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/u142pfptsm/out/v1/1caa3b2dfa9e448d8f61209bdfc1acdc/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/5r1nzp5/tsn2.png" group-title="SPORTS🏅",TSN 2 🇨🇦
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/v5v9yfn62i/out/v1/0991e33d09da46b2857fcc845db95c40/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r6FWmrW/tsn3.png" group-title="SPORTS🏅",TSN 3 🇨🇦
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/mrskysvotx/out/v1/ad58961bd8fd48d2944e461c034b8914/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/PxGj1GQ/tsn4.png" group-title="SPORTS🏅",TSN 4 🇨🇦
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/irtfdsri14/out/v1/165128c314e944faa3d79e107974b323/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F4dfsDM/tsn5.png" group-title="SPORTS🏅",TSN 5 🇨🇦
+https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/clients/dash/enc/mttgh1c4ei/out/v1/9cc664b146744e2ba23066aa048efbc5/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/PxGj1GQ/tsn4.png" group-title="SPORTS🏅",TSN 4 🇨🇦
+https://lott3-web-opus.cdn.avp.telus.net/232006004133/vxfmt=dp/manifest.mpd?device_profile=dashvmx
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NFGNs5T/tudn.png" group-title="SPORTS🏅",TUDN 🇲🇽
+https://aka-live1-ott.izzigo.tv/1/out/u/dash/TUDN-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NFGNs5T/tudn.png" group-title="SPORTS🏅",TUDN 🇺🇸
+https://cors-proxy.cooks.fyi/https://cdn-ec-chi-351.linear-tve-abrn-pil.top.comcast.net/TUDNH_HD_TVE_25039_0_7642147744339498163.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HTw8QzTp/tv2sportdk.png" group-title="SPORTS🏅",TV2 SPORT 🇩🇰
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_tv2sporthd_dk_live/sm_tv2sporthd_dk_live.isml//playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/84c9tCC/tv2sportx.png" group-title="SPORTS🏅",TV2 SPORT X 🇩🇰
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_tv2_sport_x_live/sm_tv2_sport_x_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bW9whWg/tv2sport1.png" group-title="SPORTS🏅",TV2 SPORT1 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_tv2sport1_live/sm_tv2sport1_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/SX1Yvf4/tv2sport2.png" group-title="SPORTS🏅",TV2 SPORT2 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_tv2sportskanalen_live/sm_tv2sportskanalen_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RNwxw23/tv2sportpremium.png" group-title="SPORTS🏅",TV2 Sport Premium 1 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_tv2sportpremium1_live/sm_tv2sportpremium1_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RNwxw23/tv2sportpremium.png" group-title="SPORTS🏅",TV2 Sport Premium 2 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_tv2sportpremium2_live/sm_tv2sportpremium2_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k3ML0XR/tv3plus.png" group-title="SPORTS🏅",TV3+ 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_viasat4_hd_no_live/sm_viasat4_hd_no_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/p24tp0P/unifisports.png" group-title="SPORTS🏅",UNIFI SPORTS 🇲🇾
+https://unifi-live01.secureswiftcontent.com/UnifiHD/live11.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/p24tp0P/unifisports.png" group-title="SPORTS🏅",UNIFI SPORTS 🇲🇾
+https://unifi-live02.secureswiftcontent.com/UnifiHD/live11.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1nn4svg/universosports.png" group-title="SPORTS🏅",UNIVERSO (EAST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(universo-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1nn4svg/universosports.png" group-title="SPORTS🏅",UNIVERSO (WEST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(universo-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Fw2xmvZ/usantwrk.png" group-title="SPORTS🏅",USA (EAST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(usa-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Fw2xmvZ/usantwrk.png" group-title="SPORTS🏅",USA (EAST) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(usa-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Fw2xmvZ/usantwrk.png" group-title="SPORTS🏅",USA (WEST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(usa-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Fw2xmvZ/usantwrk.png" group-title="SPORTS🏅",USA (WEST) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(usa-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Fw2xmvZ/usantwrk.png" group-title="SPORTS🏅",USA (WEST) 🇺🇸
+https://cfrt.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(usa-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/K7QZzcD/uzsport.pnghttps://i.ibb.co.com/K7QZzcD/uzsport.png" group-title="SPORTS🏅SPORTS🏅",UZ SPORT 🇺🇿UZ SPORT 🇺🇿
+https://vs1759.vcdn.biz/519f03ad03fe54e0d772b98cf1be2087_megogo/live/hls/b/4000/u_sid/0/o/140085841/rsid/e31ac304-6b51-4858-8220-2426f7ba0679/u_uid/0/u_vod/0/u_device/cms_webandroid/u_devicekey/_site_mobile/lip/213.230.87.109*asn/u_srvc/83576/u_did/web_A3X9Ki7uk5l71nHQLj1IQyMVwDVRnQLz/type.live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/J5nm4Gt/irbvarzesh.png" group-title="SPORTS🏅",VARZESH 🇮🇷
+https://ncdn.telewebion.com/varzesh/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WsDcpQq/vsport1.png" group-title="SPORTS🏅",V Sport 1 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_viasport1_hd_live/sm_viasport1_hd_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fxPGRt7/vsport2.png" group-title="SPORTS🏅",V Sport 2 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_viasport2_hd_live/sm_viasport2_hd_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/X55jLTZ/vsport3.png" group-title="SPORTS🏅",V Sport 3 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_viasport3_hd_live/sm_viasport3_hd_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/crWgv5z/vsportplus.png" group-title="SPORTS🏅",V Sport + 🇳🇴
+https://cors-proxy.cooks.fyi/https://cd-stream-live.telenorcdn.net/cdgo/sm_viasport_pluss_hd_live/sm_viasport_pluss_hd_live.isml/playlist.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/6sPvZmS/wsport.png" group-title="SPORTS🏅",W-SPORT
+https://op-group1-swiftservehd-1.dens.tv/h/h26/S4/mnf.m3u8
+#EXTINF:-1 tvg-logo="" group-title=" group-title="SPORTS🏅",WIN+ SPORTS
+https://covoslivechannels2dash.clarovideo.com/Content/DASH_DASH_FK/Live/Channel(WINPREMIUM)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/rMqyf0w/wwe.png" group-title="SPORTS🏅",WWE NETWORK 🇺🇸
+https://cfrt.stream.peacocktv.com/Content/CMAF_CTR-4s/Live/channel(vc106wh3yw)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/rMqyf0w/wwe.png" group-title="SPORTS🏅",WWE NETWORK 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_CTR-4s-v2/Live/channel(vc106wh3yw)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HV2c1Cc/ziggosport.png" group-title="SPORTS🏅",ZIGGO SPORT 🟠 🇳🇱
+https://wp1-anp-g05060506-ufa-nl.t1.prd.dyncdn.dmdsdp.com/live/disk1/NL_000094_019321/go-dash-fhd-avc/NL_000094_019321.mpd?p=web
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HV2c1Cc/ziggosport.pnghttps://i.ibb.co.com/3fNq3Dr/ziggosport2.png" group-title="SPORTS🏅SPORTS🏅",ZIGGO SPORT 🇳🇱ZIGGO SPORT 2 🇳🇱
+https://mag03.tvx.prd.tv.odido.nl/wh7f454c46tw266117884_-1972819316/PLTV/86/224/3221241560/3221241560.mpd?accountinfo=~~V2.0~OhA1DF4svOZppKxb-t-Ngw144cce44121c63284a33d5453493e5c8~1_Fmlu5PevHMYnEi9Z_HX2goKAd0VHSuxZMoIcAXcawYvG1meqGp2eQ2Ibhjvh7e59e7f6df3d57f23a32024ad67f0f19dc:UTC,
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/b2Q0RdR/ziggosport3.png" group-title="SPORTS🏅",ZIGGO SPORT 3 🇳🇱
+https://mag02.tvx.prd.tv.odido.nl/wh7f454c46tw407556707_-381738111/PLTV/86/224/3221241511/3221241511.mpd?accountinfo=~~V2.0~yVi0dMX4icO5Ka9e92EQfg8812e1c1044f7d357066472e3ee99ef4~2dRB9E-vDtoAbYl169LbcJpxUgWVJtbeU_PlhGfNUflphvljOb5VaEhxruETYG9qcccaf5c5b655bf7504ed7ec5a1dd798f:UTC,
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bbVShcY/ziggosport5.png" group-title="SPORTS🏅",ZIGGO SPORT 5 🇳🇱
+https://mag04.tvx.prd.tv.odido.nl/wh7f454c46tw865586829_-819821292/PLTV/86/224/3221241610/3221241610.mpd?accountinfo=~~V2.0~LNS2PBO5tyhp5z1Pe6ObBA6cd7a4ec35c4492167b9376e6dff2932~BZw2dESHw-I1PQCFh9gGxCMvrIIzgMdYAe900qj8l6aoXUX9ahyR6I9EUIu7nDR4f4887615c83ea7a8cee6dd33137c4ebe:UTC,
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/P5xs9ZF/ziggosport6.png" group-title="SPORTS🏅",ZIGGO SPORT 6 🇳🇱
+https://mag03.tvx.prd.tv.odido.nl/wh7f454c46tw1024019879_757686866/PLTV/86/224/3221241521/3221241521.mpd?accountinfo=~~V2.0~URnD_afuosWHfY5OEqRXOwfa01c8ac56cf4511de39c2c4a3cab278~iVxKjbtf2gx_dYFqI-vt5C4Cu3COYDjZaw6C_kO2T2wm30fwo1ctD1gr_e2PrgTh48867c3177f3c34842031623cb2e06c9:UTC,
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fx4ZTzW/abctv.png" group-title="ENTERTAINMENT🎭",ABC TV 🇦🇺
+https://c.mjh.nz/abc-nsw.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fx4ZTzW/abctv.png" group-title="ENTERTAINMENT🎭",ABC AUSTRALIA. 🇦🇺
+https://dsgtq5sngxkde.cloudfront.net/live/eds/AustraliaPlus/sa_dash/AustraliaPlus.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fx4ZTzW/abctv.png" group-title="ENTERTAINMENT🎭",ABC AUSTRALIA 🇦🇺
+https://streaming.indihometv.com/atm/DASH/ABC_AUSTRALIA/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fx4ZTzW/abctv.png" group-title="ENTERTAINMENT🎭",ABC AUSTRALIA 🇦🇺 🇵🇭
+https://qp-pldt-live-grp-10-prod.akamaized.net/out/u/dr_abc_aus.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zm7DJpP/allplayent.png" group-title="ENTERTAINMENT🎭",AllPlay Ent
+https://streaming.indihometv.com/atm/DASH/useeprime/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2gZVhG8/arirang.png" group-title="ENTERTAINMENT🎭",Arirang 🇰🇷
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2gZVhG8/arirang.png" group-title="ENTERTAINMENT🎭",Arirang 🇰🇷
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Arirang/sa_dash/Arirang.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="ENTERTAINMENT🎭",AZTECA 7
+https://d2ya662kz0kh0s.cloudfront.net/out/u/dash/CDMX/AZTECA-7-HD/dash/AZTECA-7-HD.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="ENTERTAINMENT🎭",AZTECA UNO
+https://d2ya662kz0kh0s.cloudfront.net/out/u/dash/CDMX/AZTECA-UNO-HD/dash/AZTECA-UNO-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/sPtnsBd/brav0.png" group-title="ENTERTAINMENT🎭",BRAVO (East) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(bravo-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/sPtnsBd/brav0.png" group-title="ENTERTAINMENT🎭",BRAVO (West) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(bravo-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8d32N6z/cjenm.png" group-title="ENTERTAINMENT🎭",CJ E&M 🇰🇷
+https://d50a1g0nh14ou.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/CJ-ENM-prod/e91c6419_2e45_4f6c_a646_b912658d73b8/hls/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/TBH3KYZ0/dramach.png" group-title="ENTERTAINMENT🎭",Drama Channel
+https://fta4-cdn-flr.visionplus.id/out/v1/db82aed7a1864935b8b8f960651c3db7/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nr4HQFm/dunialain.png" group-title="ENTERTAINMENT🎭",DUNIA LAIN🔴 🇮🇩
+https://cdn08jtedge.indihometv.com/dassdvr/130/dunialain/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/BN7HGCt/ent.png" group-title="ENTERTAINMENT🎭",ENT 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/MNCEntertainment/sa_dash/MNCEntertainment.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/D99N5JP/hitsnow.png" group-title="ENTERTAINMENT🎭",HITS NOW🔴 🇸🇬
+https://cdn08jtedge.indihometv.com/dassdvr/134/hitsnow/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/FK0Z4bQ/kix.png" group-title="ENTERTAINMENT🎭",KIX 🇭🇰
+https://dsgtq5sngxkde.cloudfront.net/live/eds/KIX/sa_dash/KIX.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8jpjkwr/kplus.png" group-title="ENTERTAINMENT🎭",K+ 🇰🇷
+https://streaming.indihometv.com/atm/DASH/kplus/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8jpjkwr/kplus.png" group-title="ENTERTAINMENT🎭",K+ 🇰🇷
+https://op-group1-swiftservehd-1.dens.tv/h/h219/index.m3u8?app_type=web&userid=lite&chname=K-PLUS_HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/p2YtMKb/maxstrm.png" group-title="ENTERTAINMENT🎭",MAXSTREAM🔴 🇸🇬
+https://cdn08jtedge.indihometv.com/dassdvr/194/maxstream/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ZJgCm90/rockent.pnghttps://i.ibb.co.com/ZJgCm90/rockent.png" group-title=" group-title="ENTERTAINMENT🎭ENTERTAINMENT🎭ENTERTAINMENT🎭",ROCK ENTERTAINMENT 🇸🇬ROCK ENTERTAINMENT 🇸🇬Starz Comedy
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/clients/dash/enc/kwj9ebjr2v/out/v1/e4240c0b0310427fa7c04bbece7689f4/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nwLHk41/telemundo.png" group-title="ENTERTAINMENT🎭",TELEMUNDO (52 LA) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(kvea)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nwLHk41/telemundo.png" group-title="ENTERTAINMENT🎭",TELEMUNDO NY 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(WNJU)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nwLHk41/telemundo.png" group-title="ENTERTAINMENT🎭",TELEMUNDO Chicago 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(WSNS)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nwLHk41/telemundo.png" group-title="ENTERTAINMENT🎭",TELEMUNDO INTERNACIONAL 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(WSCV)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fkmW0MY/tvn.png" group-title="ENTERTAINMENT🎭",TVN 🇰🇷
+https://dsgtq5sngxkde.cloudfront.net/live/eds/tvN/sa_dash/tvN.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/SBCm5M8/universo.png" group-title="ENTERTAINMENT🎭",UNIVERSO (EAST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(universo-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/SBCm5M8/universo.png" group-title="ENTERTAINMENT🎭",UNIVERSO (EAST) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(universo-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/SBCm5M8/universo.png" group-title="ENTERTAINMENT🎭",UNIVERSO (WEST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(universo-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/t841hhr/usa.png" group-title="ENTERTAINMENT🎭",USA (EAST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(usa-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/t841hhr/usa.png" group-title="ENTERTAINMENT🎭",USA (WEST) 🇺🇸
+https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL1-CTR-4s/Live/channel(usa-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mJPQ5MX/visionprime.png" group-title="ENTERTAINMENT🎭",VISION PRIME 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/VisionPrime/sa_dash/VisionPrime.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/2FGJLGg/abckids.png" group-title="****😜",ABC **** 🇦🇺
+https://c.mjh.nz/abc-****.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/rkFbwRV/abcme.png" group-title="****😜",ABC ME 🇦🇺
+https://c.mjh.nz/abc-me.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DgC0xN3/animax.png" group-title="****😜",ANIMAX 🇯🇵 🇸🇬
+https://tglmp01.akamaized.net/out/v1/de55fad9216e4fe7ad8d2eed456ba1ec/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DgC0xN3/animax.png" group-title="****😜",ANIMAX 🇯🇵 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Animax/sa_dash/Animax.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KqKdMRK/aniplus.png" group-title="****😜",ANIPLUS 🇯🇵
+https://op-group1-swiftservehd-1.dens.tv/h/h201/index.m3u8?app_type=web&userid=lite&chname=ANIPLUS_HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HTHDJ7q/babi1st.png" group-title="****😜",BABY FIRST 🇺🇸
+https://streams2.sofast.tv/ptnr-yupptv/title-BABYFIRST-ENG_YuppTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c8d16110-566c-4e95-a1df-55d175e9e201/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Rpn0Rrf/babyshark.png" group-title="****😜",Baby Shark TV 🇰🇷
+https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Rpn0Rrf/babyshark.png" group-title="****😜",Baby Shark TV 🇰🇷
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60faffc3fbbc120007fc4376/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=949fff44-b258-11ee-9039-67540c86de73&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=4ecdfec3-b265-4c95-95f0-dffffa891a9f&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R2JqbjY/bkids.png" group-title="****😜",B **** 🇮🇩
+http://livestream.biznetvideo.net/biznet_kids/smil:****.smil/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mF7gyWV/cn.png" group-title="****😜",CARTOON NETWORK 🇺🇸
+https://a190aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/ampfzrmpam/out/v1/e08f3866c80040f2bc494cb48ebc7bce/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4NNf2m/cartoonito.png" group-title="****😜",CARTOONITO 🇬🇧
+https://cdn4.skygo.mn/live/disk1/Boomerang/HLS-FTA/Boomerang.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/H4NNf2m/cartoonito.pnghttps://i.ibb.co.com/zn7bHNn/cbeebies.png" group-title="****😜****😜",CARTOONITO 🇬🇧 🇷🇴CBEEBIES 🇬🇧
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Cbeebies/sa_dash/Cbeebies.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/XX9gHq7/buddystr.pnghttps://i.ibb.co.com/C29CLPp/doratv.png" group-title="****😜****😜",BUDDY STAR 🇮🇩 🇬🇧Dora TV 🇺🇸
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5d14fb6c84dd37df3b4290c5/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=949ffd00-b258-11ee-b9bb-67540c86de73&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=a228f049-3e34-4c61-88b3-7b47e6a36cf5&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/932vZfR/dreamworks.png" group-title="****😜",DREAMWORKS 🇺🇸
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Dreamwork-HD/sa_dash/Dreamwork-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/932vZfR/dreamworks.png" group-title="****😜",DREAMWORKS 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-07-prod.akamaized.net/out/u/cg_dreamworktag.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xXxyBrv/dunianak.png" group-title="****😜",DUNIA ANAK 🔴 🇮🇩
+https://cdn08jtedge.indihometv.com/dassdvr/130/duniaanak/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NyMzNn3/disneych.pnghttps://i.ibb.co.com/NyMzNn3/disneych.png" group-title="****😜****😜",DISNEY CHANNEL 🇷🇴DISNEY CHANNEL
+https://a77aivottepl-a.akamaihd.net/pdx-nitro/live/clients/dash/enc/zuf794yutz/out/v1/ca3534bfe4f148298b36719204d108e0/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/GdQY7KX/disneyjr.png" group-title="****😜",DISNEY JR
+https://a181aivottepl-a.akamaihd.net/pdx-nitro/live/clients/dash/enc/0qvo3uakfd/out/v1/d62a555c1e5945f3bae88ae4018321d4/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7QKccnm/disneyxd.png" group-title="****😜",DISNEY XD
+https://a53aivottepl-a.akamaihd.net/pdx-nitro/live/clients/dash/enc/jts4tzzv1k/out/v1/8a5b29f7068c415aa371ea95743382e6/cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/GdQY7KX/disneyjr.pnghttps://i.ibb.co.com/Kxp5QMG/funplanet.png" group-title="****😜****😜",DISNEY JR 🇷🇴FUN PLANET 🇮🇩
+https://streaming.indihometv.com/atm/DASH/indikids/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/w7tbfWD/horee.png" group-title="****😜",HOREE! 🔴 🇮🇩
+https://cdn08jtedge.indihometv.com/dassdvr/130/horee/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qNpjCYr/kidsflix.png" group-title="****😜",KIDSFLIX
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r7D6K2k/kidstv.png" group-title="****😜",**** TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/KidsChannel/sa_dash/KidsChannel.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/QkNWGtG/legokidstv.png" group-title="****😜",LEGO **** TV 🇺🇸
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb01a24795a6000762fe83/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=94a0043a-b258-11ee-b6c7-67540c86de73&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=bca05fe1-d777-48d3-80f2-58183408d1d1&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/XYH1m9q/mentaritv.png" group-title="****😜",MENTARI TV 🔴 🇮🇩
+https://cdn08jtedge.indihometv.com/dassdvr/134/mentaritv/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r3ss43b/mykidz.pnghttps://i.ibb.co.com/r3ss43b/mykidz.png" group-title="****😜****😜",MYKIDZ TV 🇮🇩MYKIDZ TV 🇮🇩
+http://op-group1-swiftservehd-1.dens.tv/h/h191/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=My_Kidz_HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tJ27PX5/nick.png" group-title="****😜",NICKELODEON 🇺🇸 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Nickelodeon/sa_dash/Nickelodeon.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Gkz5wjx/nickjr.png" group-title="****😜",NICK JR 🇺🇸 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/NickJr-HDD/sa_dash/NickJr-HDD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/CnPP2VL/rtejr.pnghttps://i.ibb.co.com/ydz4SLT/toonzkids.png" group-title="****😜****😜",rté jr 🇮🇪TOONZKIDS
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/toonzkids/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3BDrBvR/transformers.png" group-title="****😜",Transformers TV 🇺🇸
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb053712f22a0007ff14d2/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=94a002fa-b258-11ee-a982-67540c86de73&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=dc17f96c-eab5-42c7-bb41-6e9a3c683eeb&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Kh5Mwfd/zoomoo.png" group-title="****😜",ZOO MOO 🇳🇿
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tpLZdK6/animalplanet.pnghttps://i.ibb.co.com/tpLZdK6/animalplanet.png" group-title="KNOWLEDGE⏳KNOWLEDGE⏳",ANIMAL PLANET 🇺🇸ANIMAL PLANET 🇺🇸
+https://tr.live.cdn.cgates.lt/live/dash/561803/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tpLZdK6/animalplanet.png" group-title="KNOWLEDGE⏳",ANIMAL PLANET 🇺🇸
+https://cors-proxy.cooks.fyi/https://cdn-ec-chi-351.linear-tve-abrn-pil.top.comcast.net/ANPLD_HD_TVE_16120_0_5424775249173481163.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tpLZdK6/animalplanet.png" group-title="KNOWLEDGE⏳",ANIMAL PLANET 🔴 🇺🇸
+https://cdn08jtedge.indihometv.com/dassdvr/194/animalplanet/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8zzNQzb/bbcearth.png" group-title="KNOWLEDGE⏳",BBC EARTH 🇬🇧
+https://dsgtq5sngxkde.cloudfront.net/live/eds/BBCEarth-HD/sa_dash/BBCEarth-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8zzNQzb/bbcearth.pnghttps://i.ibb.co.com/8zzNQzb/bbcearth.png" group-title="KNOWLEDGE⏳KNOWLEDGE⏳",BBC EARTH 🇬🇧BBC EARTH 🇬🇧 🇵🇭
+https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_bbcearth_hd1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VgsqTFY/crimeinvest.png" group-title="KNOWLEDGE⏳",CRIME INVESTIGATION 🇺🇸
+https://dsgtq5sngxkde.cloudfront.net/live/eds/CrimeInvestigation/sa_dash/CrimeInvestigation.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VgsqTFY/crimeinvest.png" group-title="KNOWLEDGE⏳",CRIME INVESTIGATION 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-12-prod.akamaized.net/out/u/dr_crime_invest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VgsqTFY/crimeinvest.png" group-title="KNOWLEDGE⏳",CRIME INVESTIGATION 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/hisi_crime_and_invest/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Wnb24Mg/curiositych.png" group-title="KNOWLEDGE⏳",CURIOSITY CHANNEL 🔴 🇺🇸
+https://cdn08jtedge.indihometv.com/dassdvr/194/curiosity/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nnf5htr/discoch.png" group-title="KNOWLEDGE⏳",DISCOVERY 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-13-prod.akamaized.net/out/u/dr_discovery.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nnf5htr/discoch.png" group-title="KNOWLEDGE⏳",DISCOVERY 🇺🇸 🇹🇭
+https://cnt1-streamer3.cdn.3bbtv.com:8443/3bb/live/503/503.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gj5J7vb/discoasia.png group-title=https://i.ibb.co.com/gj5J7vb/discoasia.png group-title=" group-title="KNOWLEDGE⏳KNOWLEDGE⏳",DISCOVERY ASIA 🇺🇸DISCOVERY ASIA
+https://cdn.skygo.mn/live/disk1/Discovery_Asia/HLS-FTA/Discovery_Asia.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8DfxR99/dmax.png" group-title="KNOWLEDGE⏳",DMAX 🇩🇪
+https://p7s1-live-009-prod.akamaized.net/97bf783a/t_009/dmax-de/cenc-default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RcKjW04/globaltrekker.png" group-title="KNOWLEDGE⏳",GLOBAL TREKKER 🇸🇬
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Globaltrekker/sa_dash/Globaltrekker.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/B3YLxSh/history.png" group-title="KNOWLEDGE⏳",HISTORY 🇺🇸
+https://live.corusdigitaldev.com/groupa/live/c0ebcb53-b9fa-4359-830b-714eb459c6d1/corus-history.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/B3YLxSh/history.png" group-title="KNOWLEDGE⏳",HISTORY 🇺🇸
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_historyhd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/B3YLxSh/history.png" group-title="KNOWLEDGE⏳",HISTORY 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/nvidia_history/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/B3YLxSh/history.png" group-title="KNOWLEDGE⏳",HISTORY 2 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/hisi_h2/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r48XxcW/historyandwarfare.png" group-title="KNOWLEDGE⏳",History & Warfare Now 🇬🇧
+https://jmp2.uk/sam-USBD1200009JI.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/crPt4xH/indonesianatv.png" group-title="KNOWLEDGE⏳",INDONESIANA TV 🇮🇩
+https://tvstreamcast.com/indonesiana.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/crPt4xH/indonesianatv.pnghttps://i.ibb.co.com/8bC9QZF/inwild.png" group-title="KNOWLEDGE⏳KNOWLEDGE⏳",Musik & Folklore 🇮🇩INWILD 🇬🇧
+https://jmp2.uk/sam-GBBA220000751.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zVTNdBP/lovenature.png" group-title="KNOWLEDGE⏳",LOVE NATURE
+https://dsgtq5sngxkde.cloudfront.net/live/eds/lovenature/sa_dash/lovenature.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/T0hVvvF/lovenature4k.png" group-title="KNOWLEDGE⏳",LOVE NATURE 4K 🇨🇦
+https://d18dyiwu97wm6q.cloudfront.net/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DYsDT6K/natgeo.png" group-title="KNOWLEDGE⏳",NATGEO 🇲🇽 🇺🇸
+https://aka-live1-ott.izzigo.tv/4/out/u/dash/NAT-GEO-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DYsDT6K/natgeo.png" group-title="KNOWLEDGE⏳",NATGEO 🇺🇸 🇱🇹
+https://tr.live.cdn.cgates.lt/live/dash/561901/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DYsDT6K/natgeo.png" group-title="KNOWLEDGE⏳",NATGEO 🇺🇸
+https://at-live-3.tentcdn.eu/bpk-tv/Nat_Geo_People_HD/default/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DYsDT6K/natgeo.png" group-title="KNOWLEDGE⏳",NATGEO 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/hisi_ngc/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DYsDT6K/natgeo.pnghttps://i.ibb.co.com/DYsDT6K/natgeo.png" group-title="KNOWLEDGE⏳KNOWLEDGE⏳",NATGEO 🇺🇸 🇷🇴NATGEO 🇺🇸
+https://uselector.cdn.intigral-ott.net/NGO/NGO.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DYsDT6K/natgeo.png" group-title="KNOWLEDGE⏳",NATGEO 🇺🇸 🇦🇪
+https://uselector.cdn.intigral-ott.net/NGAD/NGAD.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pnyMJjF/natgeowild.png" group-title="KNOWLEDGE⏳",NATGEO WILD 🇺🇸 🇱🇹
+https://tr.live.cdn.cgates.lt/live/dash/561201/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pnyMJjF/natgeowild.png" group-title="KNOWLEDGE⏳",NATGEO WILD 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/hisi_ngw/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jZ2NVqN/outdoorch.png" group-title="KNOWLEDGE⏳",OUTDOOR CHANNEL
+https://dsgtq5sngxkde.cloudfront.net/live/eds/outdoorchannel/sa_dash/outdoorchannel.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f2x0Z82/trvl.png" group-title="KNOWLEDGE⏳",TRVL 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-08-prod.akamaized.net/out/u/travel_channel_sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8XrPwZG/viasatexplore.png" group-title="KNOWLEDGE⏳",Viasat EXPLORE 🇬🇧 🇧🇦
+https://webtvstream.bhtelecom.ba/hls15/viasat_explore.mpd?n=ayoyoyPh0WDAYJCl1UQlpOST0fCwcGGRJTOD1KVERbQFdBOQwaX11ISQpTXV1BKh8UDQk9ACMKKAddWVZdS1hEQUQhJjUnOklDBQcKFlYuDwYfGllMIgYXGwQMXFhBUEdET1tBVEECwMgMyhcR19SRFZd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NKz5ydJ/viasatnature.png" group-title="KNOWLEDGE⏳",Viasat NATURE 🇬🇧 🇧🇦
+https://mob.webtvstream.bhtelecom.ba/hls15/viasat_nature.mpd?n=276ceb87b528e1ce0973b5d585851284
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8XrPwZG/viasatexplore.png" group-title="KNOWLEDGE⏳",Viasat EXPLORE 🇬🇧 🇱🇹
+https://tr.live.cdn.cgates.lt/live/dash/62502/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xMG3PG5/viasathistory.png" group-title="KNOWLEDGE⏳",Viasat HISTORY 🇬🇧 🇱🇹
+https://tr.live.cdn.cgates.lt/live/dash/62501/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NKz5ydJ/viasatnature.png" group-title="KNOWLEDGE⏳",Viasat NATURE 🇬🇧 🇱🇹
+https://tr.live.cdn.cgates.lt/live/dash/62503/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/NKz5ydJ/viasatnature.png" group-title="KNOWLEDGE⏳",Viasat NATURE 🇬🇧 🇵🇱
+https://live002.cda.pl/enc007/polsatviasatnaturehd/polsatviasatnaturehd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/g68bh5m/afn.png" group-title="LIFESTYLE🎉",AFN 🇵🇭
+https://qp-pldt-live-grp-07-prod.akamaized.net/out/u/asianfoodnetwork_sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/g68bh5m/afn.png" group-title="LIFESTYLE🎉",AFN 🇹🇭
+https://cnt1-streamer16.cdn.3bbtv.com:8443/3bb/live/206/206.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/g68bh5m/afn.png" group-title="LIFESTYLE🎉",AFN🔴
+https://cdn08jtedge.indihometv.com/dassdvr/133/afc/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WV82fnp/celebtv.png" group-title="LIFESTYLE🎉",Celebrities TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/MNCInfotainment/sa_dash/MNCInfotainment.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vY9MSGC/cookingpnda.png" group-title="LIFESTYLE🎉",Cooking Panda
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=233
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/SJggJBt/foodnetwork.png" group-title="LIFESTYLE🎉",FOOD NETWORK 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-09-prod.akamaized.net/out/u/cg_foodnetwork_hd1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KKR35Cz/foodtv.png" group-title="LIFESTYLE🎉",FOOD TV 🇺🇸
+https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5877ac8cb791f4eb4a140d81/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=949fee82-b258-11ee-8761-67540c86de73&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=a0fc1e1a-74cd-4196-b758-c619bb5bfeb7&userId=&serverSideAds=true
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hCTsgwN/gustotv.png" group-title="LIFESTYLE🎉",GUSTO TV 🇨🇦
+https://jmp2.uk/sam-CABB2500021YQ.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zrHKmSb/foodtrvl.png" group-title="LIFESTYLE🎉",Food Travel 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/OKTVnow/sa_dash/OKTVnow.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dkn7Y9c/hncrktv.png" group-title="LIFESTYLE🎉",Hanacaraka TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/LifeStyleFashion/sa_dash/LifeStyleFashion.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hCwSVg8/hgtv.png" group-title="LIFESTYLE🎉",HGTV 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-08-prod.akamaized.net/out/u/hgtv_hd1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gT4gbL9/lifetime.png" group-title="LIFESTYLE🎉",LIFETIME 🇺🇸
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Lifetime/sa_dash/Lifetime.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gT4gbL9/lifetime.png" group-title="LIFESTYLE🎉",LIFETIME 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_lifetime.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/FXyDJ7k/plutotvfood.png" group-title="LIFESTYLE🎉",PLUTO TV Food 🇺🇸
+https://jmp2.uk/sam-GBAJ700002OS.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4P7422R/tastemade.png" group-title="LIFESTYLE🎉",TASTEMADE 🇺🇸
+https://jmp2.uk/sam-USBD7000189R.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hMmHhbF/tastemadetravel.png" group-title="LIFESTYLE🎉",TASTEMADE TRAVEL 🇺🇸
+https://jmp2.uk/sam-USBD700017WC.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qYtH2Gp/travelandtaste.png" group-title="LIFESTYLE🎉",TASTE&TRAVEL
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/x6kcZRC/travelxp.png" group-title="LIFESTYLE🎉",TRAVELXP 🇺🇸
+https://travelxp-travelxp-1-se.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title=" group-title="MOVIES🍿",3BB Asian Hits 🇹🇭
+https://cnt1-streamer9.cdn.3bbtv.com:8443/3bb/live/101/101.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zJdyCpD/amc.png" group-title="MOVIES🍿",AMC 🇺🇸 🇪🇸
+https://5def33c73f084e11a19ca77697d6b413.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_AMCPresents/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zJdyCpD/amc.png" group-title="MOVIES🍿",AMC 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/nvidia_amc/playlist_cenc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f9XVz9j/axn.png" group-title="MOVIES🍿",AXN 🇺🇸
+https://dsgtq5sngxkde.cloudfront.net/live/eds/AXN/sa_dash/AXN.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f9XVz9j/axn.png" group-title="MOVIES🍿",AXN 🇺🇸
+https://streaming.indihometv.com/atm/DASH/axn/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f9XVz9j/axn.png" group-title="MOVIES🍿",AXN 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-06-prod.akamaized.net/out/u/cg_axn_sd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f9XVz9j/axn.png" group-title="MOVIES🍿",AXN 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/hisi_axn/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f9XVz9j/axn.png" group-title="MOVIES🍿",AXN BLACK 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/hisi_axn_black/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/f9XVz9j/axn.png" group-title="MOVIES🍿",AXN WHITE 🇺🇸 🇸🇰
+https://dash2.antik.sk/stream/hisi_axn_white/playlist_cbcs.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Yf7XNzn/bioskopid.png" group-title="MOVIES🍿",BIOSKOP INDONESIA 🔴 🇮🇩
+https://cdn08jtedge.indihometv.com/dassdvr/130/bioskopindonesia_dash/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/FX146VT/ccm.png" group-title="MOVIES🍿",CCM 🇭🇰
+https://dsgtq5sngxkde.cloudfront.net/live/eds/CelestialClassic/sa_dash/CelestialClassic.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gdYvVdB/cm.png" group-title="MOVIES🍿",CELESTIAL MOVIES 🇭🇰
+https://dsgtq5sngxkde.cloudfront.net/live/eds/CelestialMovie/sa_dash/CelestialMovie.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M8bPn6b/originals.png" group-title="MOVIES🍿",ORIGINALS 🇬🇧
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Cinemachi-HD/sa_dash/Cinemachi-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/sVqCm4x/cinedge.png" group-title="MOVIES🍿",CINEEDGE 🇬🇧
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Cinemachi-Action/sa_dash/Cinemachi-Action.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/6t01wzG/supperix.png" group-title="MOVIES🍿",SUPERRIX MAX 🇬🇧
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Cinemachi-Max-HD/sa_dash/Cinemachi-Max-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/TBwRZ8J/uniques.png" group-title="MOVIES🍿",UNIQUES 🇬🇧
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Cinemachi-Xtra-HD/sa_dash/Cinemachi-Xtra-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/t9S9mhT/fxlif.png" group-title="MOVIES🍿",FOX LIFE 🇱🇹 🇺🇸
+https://tr.live.cdn.cgates.lt/live/dash/561301/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/SmZJvSD/galaxy.png" group-title="MOVIES🍿",GALAXY 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Galaxy-HD/sa_dash/Galaxy-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/b52ZmzY/galaxyprem.png" group-title="MOVIES🍿",GALAXY PREMIUM 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/GalaxyPremium-HD/sa_dash/GalaxyPremium-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mX0d1qR/hits.png" group-title="MOVIES🍿",HITS 🇸🇬
+https://dsgtq5sngxkde.cloudfront.net/live/eds/HITS/sa_dash/HITS.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pvs4c09/hitsmovies.png" group-title="MOVIES🍿",HITS MOVIES 🇸🇬
+https://dsgtq5sngxkde.cloudfront.net/live/eds/HitsMovies/sa_dash/HitsMovies.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qgYQyVV/cinemax.png" group-title="MOVIES🍿",CINEMAX 🇺🇸 🇹🇭
+https://cnt1-streamer17.cdn.3bbtv.com:8443/3bb/live/107/107.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wzNw0zL/hbo.png" group-title="MOVIES🍿",HBO 🇹🇭 🇺🇸
+https://cnt1-streamer9.cdn.3bbtv.com:8443/3bb/live/103/103.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r0rYwjC/hbofami.png" group-title="MOVIES🍿",HBO FAMILY 🇺🇸 🇹🇭
+https://cnt1-streamer18.cdn.3bbtv.com:8443/3bb/live/106/106.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tMw7TZj/hbohits.png" group-title="MOVIES🍿",HBO HITS 🇺🇸 🇹🇭
+https://cnt1-streamer17.cdn.3bbtv.com:8443/3bb/live/105/105.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WBVQq4Y/hbosig.png" group-title="MOVIES🍿",HBO SIGNATURE 🇺🇸 🇹🇭
+https://cnt1-streamer4.cdn.3bbtv.com:8443/3bb/live/104/104.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qgYQyVV/cinemax.png" group-title="MOVIES🍿",CINEMAX 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-01-prod.akamaized.net/out/u/cg_cinemax.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wzNw0zL/hbo.png" group-title="MOVIES🍿",HBO 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_hbohd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/r0rYwjC/hbofami.png" group-title="MOVIES🍿",HBO FAMILY 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_hbofam.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/tMw7TZj/hbohits.png" group-title="MOVIES🍿",HBO HITS 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-09-prod.akamaized.net/out/u/cg_hbohits.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WBVQq4Y/hbosig.png" group-title="MOVIES🍿",HBO SIGNATURE 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-01-prod.akamaized.net/out/u/cg_hbosign.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pnByWRT/hbo2.png" group-title="MOVIES🍿",HBO2 🇲🇽 🇺🇸
+https://aka-live1-ott.izzigo.tv/5/out/u/dash/HBO2-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/CwTbZSz/hbomundi.png" group-title="MOVIES🍿",HBO MUNDI 🇲🇽 🇺🇸
+https://aka-live1-ott.izzigo.tv/5/out/u/dash/HBO-MUNDI-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/267L5mS/hbopop.png" group-title="MOVIES🍿",HBO POP 🇲🇽 🇺🇸
+https://aka-live1-ott.izzigo.tv/5/out/u/dash/HBO-POP-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Ch4MgFd/imc.png" group-title="MOVIES🍿",IMC 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/IndonesiaMovieChannels-HD/sa_dash/IndonesiaMovieChannels-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KVh2kfQ/ion.png" group-title="MOVIES🍿",ION 🇺🇸
+https://d1mumb5jst6zw0.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rqzc6u2smk8dg/ion.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/LnJSkjh/ionplus.png" group-title="MOVIES🍿",ION Plus 🇺🇸
+https://d2olmevnzmviuu.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-drh5os33njrnt/ion_plus.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/thb3gcP/mnplus.png" group-title="MOVIES🍿",MN+
+https://times-ott-live.akamaized.net/v1/dash/840a24ccd7c75076211d060179b3ad0c64fdc6ca/live_drm_mnplus/out/v1/254ff351a5d543a88abf92189bff886e/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/thb3gcP/mnplus.png" group-title="MOVIES🍿",MN+
+https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jT6nVFW/mnx.png" group-title="MOVIES🍿",MNX
+https://times-ott-live.akamaized.net/v1/dash/840a24ccd7c75076211d060179b3ad0c64fdc6ca/live_drm_mnxhd/out/v1/405c7c835d534bc8afcf9cd5daa7f77d/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jT6nVFW/mnx.png" group-title="MOVIES🍿",MNX
+https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/z72Hk70/mycinema.png" group-title="MOVIES🍿",MY CINEMA 🇮🇩
+https://op-group1-swiftservehd-1.dens.tv/h/h192/index.m3u8?app_type=web&userid=lite&chname=My_Cinema_HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/t4fNCXN/mycinemaasia.png" group-title="MOVIES🍿",MY CINEMA ASIA 🇮🇩
+https://op-group1-swiftservehd-1.dens.tv/h/h193/index.m3u8?app_type=web&userid=lite&chname=My_Cinema_Asia
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/FDp1J8B/mce.png" group-title="MOVIES🍿",MY CINEMA EUROPE
+https://op-group1-swiftservehd-1.dens.tv/h/h18/index.m3u8?app_type=web&userid=lite&chname=My_Cinema_Europe_HD
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/S0LTLmm/myfamilych.png" group-title="MOVIES🍿",MY FAMILY CHANNEL 🇮🇩
+https://op-group1-swiftservehd-1.dens.tv/h/h194/index.m3u8?app_type=web&userid=lite&chname=My_Family_Channel
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xShgJyY/one.png" group-title="MOVIES🍿",ONE 🇰🇷
+https://dsgtq5sngxkde.cloudfront.net/live/eds/SetOne/sa_dash/SetOne.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qCfw7yD/rockact.png" group-title="MOVIES🍿",ROCK ACTION 🇸🇬
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Rockaction/sa_dash/Rockaction.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xX2dRh0/showcase.png" group-title="MOVIES🍿",SHOWCASE 🇨🇦
+https://live.corusdigitaldev.com/groupd/live/376c96cd-193f-46d1-a2b6-7c2b78cb0aa5/corus-showcase.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/B4PqfW2/sonych.png" group-title="MOVIES🍿",SONY CHANNEL 🇧🇷
+https://d1r94zrwa3gnlo.cloudfront.net/livestore102/stream/hls/279/279.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Z2hPxjQ/sonymvs.png" group-title="MOVIES🍿",SONY MOVIES 🇧🇷
+https://d1r94zrwa3gnlo.cloudfront.net/livestore103/stream/hls/1475/1475.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/kghFwG44/starzply.png" group-title="MOVIES🍿",STARZPLAY ACTION
+https://neacdnpop3-edge02.aws.playco.com/live/eds/StarzPlay_Action/DASH/StarzPlay_Action.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wfNGKXy/studiouniv.png" group-title="MOVIES🍿",Studio Universal
+https://fta1-cdn-flr.visionplus.id/out/v1/dc63bd198bc44193b570e0567ff5b22c/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gyvGPjT/syfy.png" group-title="MOVIES🍿",SyFy (East) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(syfy-east)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gyvGPjT/syfy.png" group-title="MOVIES🍿",SyFy (West) 🇺🇸
+https://fsly.stream.peacocktv.com/Content/CMAF_OL1-CTR-4s/Live/channel(syfy-west)/master.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vhYQ8Kg/tnt.png" group-title="MOVIES🍿",TNT 🇲🇽
+https://aka-live1-ott.izzigo.tv/2/out/u/dash/TNT-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vc5S95M/tvnmovies.pnghttps://i.ibb.co.com/zNwFf6z/thrill.png" group-title="MOVIES🍿MOVIES🍿",TVN MOVIES 🇰🇷Thrill
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Thrill/sa_dash/Thrill.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/F60rSrv/univpremiere.png" group-title="MOVIES🍿",UNIVERSAL PREMIERE 🇺🇸 🇪🇸
+https://unipluslivedash.akamaized.net/universalpremiert0/manifest.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="MOVIES🍿",Universal Reality
+https://aka-live1-ott.izzigo.tv/2/out/u/dash/UNIVERSAL-REALITY-HD/default.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="MOVIES🍿",Universal Premiere
+https://aka-live1-ott.izzigo.tv/2/out/u/dash/UNIVERSAL-PREMIERE-HD/default.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="MOVIES🍿",Universal Comedy
+https://aka-live1-ott.izzigo.tv/2/out/u/dash/UNIVERSAL-COMEDY-HD/default.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KwdwK84/wbtv.png" group-title="MOVIES🍿",WB TV 🇺🇸 🇵🇭
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_warnertvhd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KwdwK84/wbtv.pnghttps://i.ibb.co.com/KwdwK84/wbtv.png" group-title="MOVIES🍿MOVIES🍿",WB TV 🇺🇸WB TV 🇺🇸
+https://streaming.indihometv.com/atm/DASH/warner/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KwdwK84/wbtv.png" group-title="MOVIES🍿",WB TV 🇺🇸
+https://cdngb196.indihometv.com/atm/DASH/warner/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Kj5gRmgZ/andtv.png" group-title="MOVIES🍿",And TV 🇮🇳
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andtv/default/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0cCnnT4/andpictures.png" group-title="MOVIES🍿",And Pictures 🇮🇳
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andpictures/default/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bgGRBG9/zeeaction.png" group-title="MOVIES🍿",Zee Action 🇮🇳
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeeaction/default/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vXvYKTB/zeebioskop.png" group-title="MOVIES🍿",ZEE BIOSKOP 🇮🇳
+https://dsgtq5sngxkde.cloudfront.net/live/eds/ZeeBIOSKOP/sa_dash/ZeeBIOSKOP.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Ykzc1gk/zeecinema.png" group-title="MOVIES🍿",Zee Cinema 🇮🇳
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinema/default/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Ykzc1gk/zeecinema.png" group-title="MOVIES🍿",Zee Cinema ᴴᴰ 🇮🇳
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeecinemahd/default/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/B2TwSY4x/zeeetv.png" group-title="MOVIES🍿",Zee TV 🇮🇳
+https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Zeetv/default/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",IMTV
+https://5bf7b725107e5.streamlock.net/imtv/imtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Maleo
+https://play.accolamedia.id/accola/maleo.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",MIC TV
+https://v2.siar.us/mic/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Music TV
+https://dsgtq5sngxkde.cloudfront.net/live/eds/MusicChannel/sa_dash/MusicChannel.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Musik Indonesia
+https://cdn08jtedge.indihometv.com/dassdvr/134/musikindo/manifest.mpd
+#EXTINF:-1 group-title="MUSIC🎧",Prambors TV
+https://streaming.indihometv.com/atm/DASH/PRAMBORS_TV/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",POP Music
+https://play.accolamedia.id/accola/popmusic.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Trace Urban
+https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo '70s
+https://jmp2.uk/sam-USBD300011KQ.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo '80s
+https://jmp2.uk/sam-USBD300012YC.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo 2K
+https://jmp2.uk/sam-USBB4400015F5.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo Holiday
+https://jmp2.uk/sam-USBD1200008GL.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo Latino
+https://jmp2.uk/sam-USBC3600015GF.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo Pop
+https://jmp2.uk/sam-USBC3600008WY.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo R&B
+https://jmp2.uk/sam-USBC3900009K5.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjwBb7V/musiclab.png" group-title="MUSIC🎧",Vevo Retro Rock
+https://jmp2.uk/sam-USBD3000145P.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bQvyMnY/antv.png" group-title="NASIONAL📺",ANTV 🇮🇩
+https://op-group1-swiftservehd-1.dens.tv/s/s07/01.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bQvyMnY/antv.png" group-title="NASIONAL📺",ANTV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/ANTV/sa_dash/ANTV.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bQvyMnY/antv.png" group-title="NASIONAL📺",ANTV 🇮🇩
+https://d84q7nw4qf3j3.cloudfront.net/out/v1/0a6c6b1534444ab4bd903af8761e6747/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/C26wQ5D/berita1.png" group-title="NASIONAL📺",BERITA SATU 🇮🇩
+https://b1world.beritasatumedia.com/Beritasatu/B1World_manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/cvMwpyd/btv.png" group-title="NASIONAL📺",BTV 🇮🇩
+https://b1news.beritasatumedia.com/Beritasatu/B1News_manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/wp5SdpW/cnbcindo.png" group-title="NASIONAL📺",CNBC INDONESIA 🇮🇩
+https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7NvJhWJ/cnnindo.png" group-title="NASIONAL📺",CNN INDONESIA 🇮🇩
+https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/khnD6CC/gtv.png" group-title="NASIONAL📺",GTV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/GTV-HD/sa_dash/GTV-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjNQwrH/indosiar.pnghttps://i.ibb.co.com/xjNQwrH/indosiar.png" group-title="NASIONAL📺NASIONAL📺",INDOSIAR 🇮🇩INDOSIAR 🇮🇩
+https://streaming.indihometv.com/atm/DASH/indosiar/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xjNQwrH/indosiar.png" group-title="NASIONAL📺",INDOSIAR 🇮🇩
+http://op-group1-swiftservesd-1.dens.tv/s/s04/index.m3u8?app_type=web&userid=lite&chname=Indosiar
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/d6sfBLj/inews.png" group-title="NASIONAL📺",INEWS 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/iNewsTV-HDD/sa_dash/iNewsTV-HDD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/d6sfBLj/inews.png" group-title="NASIONAL📺",INEWS 🇮🇩
+https://inews-cutv.rctiplus.id/inews-sdi.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/d6sfBLj/inews.png" group-title="NASIONAL📺",INEWS 🇮🇩
+https://streaming.indihometv.com/atm/DASH/inews/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/MR6fmDw/kompastv.png" group-title="NASIONAL📺",KOMPAS TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/KompasTV/sa_dash/KompasTV.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/MR6fmDw/kompastv.png" group-title="NASIONAL📺",KOMPAS TV 🇮🇩
+https://d2xz2v5wuvgur6.cloudfront.net/out/v1/dafcaf8b26064ae7b27702088240b535/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/MR6fmDw/kompastv.png" group-title="NASIONAL📺",KOMPAS TV 🇮🇩
+http://op-group1-swiftservehd-1.dens.tv/h/h234/02.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mVR63q3t/mdtv.png" group-title="NASIONAL📺",MDTV 🇮🇩
+https://op-group1-swiftservesd-1.dens.tv/h/h06/index.m3u8?app_type=web&userid=lite&chname=NET.
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mVR63q3t/mdtv.png" group-title="NASIONAL📺",MDTV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/NetTV-HD/sa_dash/NetTV-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mVR63q3t/mdtv.png group-title=" group-title="NASIONAL📺",MDTV 🔴 🇮🇩
+https://cdn08jtedge.indihometv.com/dassdvr/133/net/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Vvtcxd4/mgn.png" group-title="NASIONAL📺",METRO GLOBE NETWORK 🇮🇩
+https://edge.medcom.id/live-edge/smil:mgnch.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G9NY1P4/metrotv.png" group-title="NASIONAL📺",METRO TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Metro-TV2/sa_dash/Metro-TV2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G9NY1P4/metrotv.png" group-title="NASIONAL📺",METRO TV 🇮🇩
+https://d2tjypxxy769fn.cloudfront.net/out/v1/fd4360b1c12c4375848c8f085fd51d41/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G9NY1P4/metrotv.png" group-title="NASIONAL📺",METRO TV 🇮🇩
+https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/G9NY1P4/metrotv.png" group-title="NASIONAL📺",METRO TV 🇮🇩
+http://op-group1-swiftservehd-1.dens.tv/h/h211/02.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qjg9wCC/mnctv.png" group-title="NASIONAL📺",MNC TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/MNCTV-HD/sa_dash/MNCTV-HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/qjg9wCC/mnctv.png" group-title="NASIONAL📺",MNC TV 🇮🇩
+https://mnctv-cutv.rctiplus.id/mnctv-sdi.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nsSg2Q7/moji.png" group-title="NASIONAL📺",MOJI 🇮🇩
+https://cdn08jtedge.indihometv.com/dassdvr/134/ochannel/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dJrj97X/nusantaratv.png" group-title="NASIONAL📺",NUSANTARA TV 🇮🇩
+https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dJrj97X/nusantaratv.png" group-title="NASIONAL📺",NUSANTARA TV 🇮🇩
+https://streaming.indihometv.com/atm/DASH/nusantaratv/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dM0SYrN/rcti.png" group-title="NASIONAL📺",RCTI 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/RCTI-DD/sa_dash/RCTI-DD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dM0SYrN/rcti.png" group-title="NASIONAL📺",RCTI 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/rcti-2/sa_dash/rcti-2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dM0SYrN/rcti.png" group-title="NASIONAL📺",RCTI 🇮🇩
+https://rcti-cutv.rctiplus.id/rcti-sdi.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hgYsR6H/rrinet.png" group-title="NASIONAL📺",RRI NET 🇮🇩
+https://public-streaming.rri.co.id/memfs/a3a573d6-1ed3-4d6e-9f9f-e9a4e2cefd9d.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/b1tcbgm/rtv.png" group-title="NASIONAL📺",RTV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/RTV/sa_dash/RTV.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/b1tcbgm/rtv.png" group-title="NASIONAL📺",RTV 🇮🇩
+https://streaming.indihometv.com/atm/DASH/RAJAWALI_TV/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/b1tcbgm/rtv.png" group-title="NASIONAL📺",RTV 🇮🇩
+https://op-group1-swiftservehd-1.dens.tv/h/h10/index.m3u8?app_type=web&userid=lite&chname=RTV
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JcdKRXb/sctv.png" group-title="NASIONAL📺",SCTV 🇮🇩
+http://op-group1-swiftservehd-1.dens.tv/h/h217/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pbvprNQ/sindonewstv.png" group-title="NASIONAL📺",SINDONEWS TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/MNCnews-HDD/sa_dash/MNCnews-HDD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k3S01Fh/transtv.png" group-title="NASIONAL📺",TRANS TV 🇮🇩
+https://video.detik.com/transtv/smil:transtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/k3S01Fh/transtv.png" group-title="NASIONAL📺",TRANS TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/TransTV-2/sa_dash/TransTV-2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/V37y7jf/trans7.png" group-title="NASIONAL📺",TRANS 7 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Trans7-2/sa_dash/Trans7-2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/V37y7jf/trans7.png" group-title="NASIONAL📺",TRANS 7 🇮🇩
+https://video.detik.com/trans7/smil:trans7.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/V37y7jf/trans7.png" group-title="NASIONAL📺",TRANS 7 🇮🇩
+https://streaming.indihometv.com/atm/DASH/trans7/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HFjSW0t/tvone.png" group-title="NASIONAL📺",TV ONE 🇮🇩
+http://op-group1-swiftservehd-1.dens.tv/h/h224/02.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HFjSW0t/tvone.png" group-title="NASIONAL📺",TV ONE 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/TVOne-2/sa_dash/TVOne-2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HFjSW0t/tvone.png" group-title="NASIONAL📺",TV ONE 🇮🇩
+https://d3b0v7fggu5zwm.cloudfront.net/out/v1/f3df48faafaf4198a65b9763140fce30/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HFjSW0t/tvone.png" group-title="NASIONAL📺",TV ONE 🇮🇩
+https://streaming.indihometv.com/atm/DASH/tvone/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/J35bLKV/tvrparlemen.pnghttps://i.ibb.co.com/4F68vbH/tvri.pnghttps://i.ibb.co.com/4F68vbH/tvri.png" group-title="NASIONAL📺NASIONAL📺NASIONAL📺",TVR PARLEMEN 🇮🇩TVRI NASIONAL 🇮🇩TVRI NASIONAL 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4F68vbH/tvri.png" group-title="NASIONAL📺",TVRI WORLD 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4F68vbH/tvri.png" group-title="NASIONAL📺",TVRI SPORT 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KxLH0R7/ugtv.png" group-title="NASIONAL📺",UGTV 🇮🇩
+https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Gk301YC/vtv.pnghttps://i.ibb.co.com/QfNWM7g/balitv.png" group-title="NASIONAL📺DAERAH📌",VTV 🇮🇩BALI TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/BaliTV/sa_dash/BaliTV.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/SKBRCxv/bantentv.png" group-title="DAERAH📌",BANTEN TV 🇮🇩
+https://5bf7b725107e5.streamlock.net/bantentv/bantentv/playlist.m3u8
+#EXTINF:-1 tvg-logo="" group-title=" group-title="DAERAH📌",BUNGO TV 🇮🇩
+https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dmxSG5d/daaitv.png" group-title="DAERAH📌",DAAI TV 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/DAAITV/sa_dash/DAAITV.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WF0tBgw/elshintatv.png" group-title="DAERAH📌",ELSHINTA TV 🇮🇩
+https://ams.juraganstreaming.com:5443/LiveApp/streams/elshintatv.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Kq914yT/jawapostv.png" group-title="DAERAH📌",JAWAPOS TV 🇮🇩
+https://jawapostv.siar.us/jawapostv/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dGGYckK/jogjatv.png" group-title="DAERAH📌",JOGJA TV 🇮🇩
+https://mam.jogjaprov.go.id:1937/tv/jitv_720p/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/bK109C9/sampittv.png" group-title="DAERAH📌",SAMPIT TV 🇮🇩
+https://e.siar.us/live/sampit-tv.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDswYZF/tatv.png" group-title="DAERAH📌",TATV 🇮🇩
+https://tatv.siar.us/tatv/live.sdp/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Jakarta 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Ambon 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Bali 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Bangka Belitung 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Bengkulu 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Gorontalo 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Jawa Barat 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Jambi 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Jawa Tengah 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Jawa Timur 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Kalimantan Barat 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Kalimantan Selatan 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Kalimantan Tengah 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Kalimantan Timur 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Kaltim/hls/Kaltim.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Lampung 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Aceh 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI NTB 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI NTT 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Papua 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Riau 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Riau/hlstl/Riau.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sulawesi Barat 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sulawesi Selatan 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sulawesi Tengah 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sulawesi Tenggara 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sulawesi Utara 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sumatra Barat 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sumatra Selatan 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Sumatra Utara 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Sumut/hls/Sumut.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Yogyakarta 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/ct3TzQ3/tvridaerah.png" group-title="DAERAH📌",TVRI Papua Barat 🇮🇩
+https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/51JsdJR/africanews.png" group-title="NEWS📰",AFRICANEWS. 🌍
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/africanews/africanews-en.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mtf68tB/aljazeera.png" group-title="NEWS📰",AL JAZEERA ARABIC 🇶🇦
+https://live-hls-web-aja-fa.getaj.net/AJA/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mtf68tB/aljazeera.png" group-title="NEWS📰",AL JAZEERA ENGLISH 🇶🇦
+https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gmf3HXQ/bbcnews.png" group-title="NEWS📰",BBC NEWS 🇬🇧
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/gmf3HXQ/bbcnews.png" group-title="NEWS📰",BBC NEWS 🇬🇧
+https://d2vnbkvjbims7j.cloudfront.net/containerA/LTN/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Qn2TXng/bloomberg.png" group-title="NEWS📰",Bloomberg 🇺🇸
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Bloomberg/sa_dash/Bloomberg.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KK8qXqf/cgtn.png" group-title="NEWS📰",CGTN ENGLISH 🇨🇳
+https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fxkH20y/cna.png" group-title="NEWS📰",CHANNEL NEWS ASIA 🇸🇬
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fxkH20y/cna.png" group-title="NEWS📰",CHANNEL NEWS ASIA 🇸🇬
+https://d2e1asnsl7br7b.cloudfront.net/4c152bfc7ad2463d928bfbec0990eaeb/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hRm12vY1/cnbcasia.png" group-title="NEWS📰",CNBC ASIA 🌏
+https://dsgtq5sngxkde.cloudfront.net/live/eds/CNBC/sa_dash/CNBC.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/hRm12vY1/cnbcasia.png" group-title="NEWS📰",🔴 CNBC ASIA 🌏
+https://cdn08jtedge.indihometv.com/dassdvr/134/cnbcasia/manifest.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="NEWS📰",CTV NEWS 🇨🇦
+https://live-news.video.9c9media.com/f/news/ctvnews/manifest.mpd
+#EXTINF:-1 tvg-logo="" group-title=" group-title="NEWS📰",CNN
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/6WptH1Q/dw.png" group-title="NEWS📰",DW ENGLISH 🇩🇪
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/b56BV53/euronews.png" group-title="NEWS📰",EURONEWS. 🇪🇺
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/euronews/euronews-en.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vJt3csF/france24.png" group-title="NEWS📰",FRANCE24 ENGLISH 🇫🇷
+https://dsgtq5sngxkde.cloudfront.net/live/eds/France24/sa_dash/France24.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jLzBFtx/nhkworldjapan.png" group-title="NEWS📰",NHK World Japan 🇯🇵
+https://dsgtq5sngxkde.cloudfront.net/live/eds/NHKWorldTV/sa_dash/NHKWorldTV.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/WyNjr4b/nhkworldpremium.png" group-title="NEWS📰",NHK World Premium 🇯🇵
+https://dsgtq5sngxkde.cloudfront.net/live/eds/NHKWorldPremium/sa_dash/NHKWorldPremium.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/0fvLFLH/skynews.png" group-title="NEWS📰",sky NEWS 🇬🇧
+https://linear417-gb-hls1-prd-ak.cdn.skycdp.com/100e/Content/HLS_001_1080_30/Live/channel(skynews)/index_1080-30.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jR80sw4/seatoday.png" group-title="NEWS📰",SEA TODAY 🇮🇩
+https://dsgtq5sngxkde.cloudfront.net/live/eds/SEA-Channel/sa_dash/SEA-Channel.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jR80sw4/seatoday.png" group-title="NEWS📰",SEA TODAY 🇮🇩
+https://hls.seatoday.com/hls_hd/seatoday.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1zFVnXg/makkahlive.png" group-title="RELIGION📿",MAKKAH LIVE 🕋 ☪
+https://quraan-enc.edgenextcdn.net/out/v1/c83937d3ef504ec49b5acd0cf7339f29/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3zB0gVk/madinahlive.png" group-title="RELIGION📿",MADINAH LIVE ☪
+https://sunna-enc.edgenextcdn.net/out/v1/561f3a49088b47869fffb53d1412fe29/index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1zFVnXg/makkahlive.png" group-title="RELIGION📿",MAKKAH LIVE 🕋 ☪
+https://op-group1-swiftservesd-1.dens.tv/s/s28/index.m3u8?app_type=web&userid=lite&chname=Quran_TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3zB0gVk/madinahlive.png" group-title="RELIGION📿",MADINAH LIVE ☪
+https://op-group1-swiftservesd-1.dens.tv/s/s27/index.m3u8?app_type=web&userid=lite&chname=Sunna_TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/88WVNkd/alwafatarim.png" group-title="RELIGION📿",AL WAFA TARIM 🇮🇩 ☪
+https://ammedia.siar.us/ammedia/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/TYc7ypJ/brtv.png" group-title="RELIGION📿",BRTV 🇮🇩 ☪
+https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zSgt2KP/mqtv.png" group-title="RELIGION📿",MQTV 🇮🇩 ☪
+https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/X4jXGcz/muslimtv.png" group-title="RELIGION📿",MUSLIM TV 🇮🇩 ☪
+https://dsgtq5sngxkde.cloudfront.net/live/eds/MNCMuslim/sa_dash/MNCMuslim.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mSpTr64/muitv.png" group-title="RELIGION📿",MUI TV 🇮🇩 ☪
+https://mui.siar.us/mui/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/yXzBRBK/tawaftv.png" group-title="RELIGION📿",TAWAF TV 🇮🇩 ☪
+https://dsgtq5sngxkde.cloudfront.net/live/eds/TawafTV/sa_dash/TawafTV.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/1dpHWQq/tv9.png" group-title="RELIGION📿",TV9 NUSANTARA 🇮🇩 ☪
+https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JvxfGrF/tvmuh.png" group-title="RELIGION📿",TV MUHAMMADIYAH 🇮🇩 ☪
+https://e.siar.us/live/tvmu.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/V944pNG/ewtn.png" group-title="RELIGION📿",EWTN 🇺🇸 ✝
+https://dsgtq5sngxkde.cloudfront.net/live/eds/EWTN/sa_dash/EWTN.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/kSMZDWG/life.png" group-title="RELIGION📿",LIFE 🇮🇩 ✝
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Life/sa_dash/Life.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M51jRbV/reformed21.png" group-title="RELIGION📿",REFORMED 21 🇮🇩 ✝
+https://dsgtq5sngxkde.cloudfront.net/live/eds/Reformed21/sa_dash/Reformed21.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/h23kXZ2/aslabel.png" group-title="Asia 🌏",KCNA 🇰🇵
+https://tv.nknews.org/tvhls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/h23kXZ2/aslabel.png" group-title="Asia 🌏",MNBSport 🇲🇳
+https://cdn.skygo.mn/live/disk1/MNBSport/DASH-FTA/MNBSport.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/h23kXZ2/aslabel.png" group-title="Asia 🌏",UBSHD 🇲🇳
+https://cdn.skygo.mn/live/disk1/UBSHD/DASH-FTA/UBSHD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",ART AFLAM
+https://neacdnpop3-edge02.aws.playco.com/live/eds/ART_Aflam/DASH/ART_Aflam.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",ART AFLAM 2
+https://neacdnpop3-edge01.aws.playco.com/live/eds/ART_Aflam_2/DASH/ART_Aflam_2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",ART CINEMA
+https://neacdnpop3-edge01.aws.playco.com/live/eds/ART_Cinema/DASH/ART_Cinema.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",DUBAI ONE 🇦🇪
+https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",DUBAI RACING 🇦🇪
+https://dmisdracta.cdn.mgmlcdn.com/events/smil:events.stream.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",DUBAI RACING 2 🇦🇪
+https://dmithrvllta.cdn.mgmlcdn.com/dubairacing/smil:dubairacing.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",DUBAI RACING 3 🇦🇪
+https://dmithrvllta.cdn.mgmlcdn.com/dubaimubasher/smil:dubaimubasher.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",DUBAI SAMA 🇦🇪
+https://dmieigthvllta.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",TV1 🇮🇷
+https://ncdn.telewebion.com/tv1/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",TV4 🇮🇷
+https://ncdn.telewebion.com/tv4/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA+ 🇮🇷
+https://euhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA COMEDY 🇮🇷
+https://comedyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA CINEMA 🇮🇷
+https://cinehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA FAMILY 🇮🇷
+https://familyhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA IRANIAN 🇮🇷
+https://irhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA JUNIOR 🇮🇷
+https://junhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA LATINO 🇮🇷
+https://latinohls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA NOSTALGIA 🇮🇷
+https://noshls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA ONE 🇮🇷
+https://onehls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA TWO 🇮🇷
+https://twohls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA SCIENCE 🇮🇷
+https://scihls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA Sonnati 🇮🇷
+https://sonhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA 4 KURD 🇮🇷
+https://4kuhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",PERSIANA 4 TURKIYE 🇮🇷
+https://turkhls.persiana.live/hls/stream.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC
+https://mbc1-enc.edgenextcdn.net/out/v1/0965e4d7deae49179172426cbfb3bc5e/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC
+https://mbc-1-usa-enc.edgenextcdn.net/out/v1/8c1ce74bfd0743aab1026ef5b2aecfa4/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC 3
+https://mbcbollywood-prod-dub-enc.edgenextcdn.net/out/v1/d5bbe570e1514d3d9a142657d33d85e6/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC 4
+https://mbc4-prod-dub-enc.edgenextcdn.net/out/v1/c08681f81775496ab4afa2bac7ae7638/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC 5
+https://shls-masr2-enc.edgenextcdn.net/out/v1/2720564b6a4641658fdfb6884b160da2/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC Drama
+https://mbc1-enc.edgenextcdn.net/out/v1/b0b3a0e6750d4408bb86d703d5feffd1/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC Drama
+https://mbcdrama-usa-enc.edgenextcdn.net/out/v1/876f960feec24a8aba9e9d3f9023174b/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC+ Drama
+https://mbcplusdrama-prod-dub-enc.edgenextcdn.net/out/v1/97ca0ce6fc6142f4b14c0a694af59eab/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC Bollywood
+https://shls-mbcbollywood-prod-dub.shahid.net/out/v1/a79c9d7ef2a64a54a64d5c4567b3462a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC Iraq
+https://iraq-prod-dub-enc.edgenextcdn.net/out/v1/c9bf1e87ea66478bb20bc5c93c9d41ea/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC masr
+https://shls-masr-enc.edgenextcdn.net/out/v1/d5036cabf11e45bf9d0db410ca135c18/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC masr2
+https://shls-masr2-enc.edgenextcdn.net/out/v1/f683685242b549f48ea8a5171e3e993a/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC PERSIA
+https://mbcbollywood-prod-dub-enc.edgenextcdn.net/out/v1/bdc7cd0d990e4c54808632a52c396946/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC MAX
+https://neacdnpop3-edge02.aws.playco.com/live/eds/MBC_Max_HD/DASH/MBC_Max_HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC ACTION
+https://neacdnpop3-edge02.aws.playco.com/live/eds/MBC_Action_HD/DASH/MBC_Action_HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",MBC+ elife
+https://neacdnpop3-edge02.aws.playco.com/live/eds/MBC_Plus_eLife_HD/DASH/MBC_Plus_eLife_HD.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",STC DRAMA
+https://uselector.cdn.intigral-ott.net/STCD/STCD.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/DDg53DB/melabel.png" group-title="Middle-East 🌍",STC FAMILY
+https://uselector.cdn.intigral-ott.net/STCF/STCF.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",HRT1 🇧🇦
+https://webtvstream.bhtelecom.ba/hls16/hrt1.mpd?n=0f9b686933f69bea61415ea9f8fcdfb1
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",HRT2 🇧🇦
+https://webtvstream.bhtelecom.ba/hls16/hrt2.mpd?n=0f9b686933f69bea61415ea9f8fcdfb1
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",HRT3 🇧🇦
+https://webtvstream.bhtelecom.ba/hls16/hrt3.mpd?n=0f9b686933f69bea61415ea9f8fcdfb1
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",HRT1 🇭🇷
+https://cdn1oiv.akamaized.net/hrtliveorigin/hrt1.smil/1/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",HRT2 🇭🇷
+https://cdn1oiv.akamaized.net/hrtliveorigin/hrt2.smil/1/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",HRT3 🇭🇷
+https://cdn1oiv.akamaized.net/hrtliveorigin/hrt3.smil/1/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",HRT4  🇭🇷
+https://cdn1oiv.akamaized.net/hrtliveorigin/hrt4.smil/1/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Ab3 🇧🇪
+https://viamotionhsi.netplus.ch/live/eds/ab3/browser-dash/ab3.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",RSI La 1 🇨🇭
+https://viamotionhsi.netplus.ch/live/eds/rsila1hd/browser-dash/rsila1hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Rts 2 🇨🇭
+https://viamotionhsi.netplus.ch/live/eds/rts2hd/browser-dash/rts2hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Srf 1 🇨🇭
+https://viamotionhsi.netplus.ch/live/eds/srf1hd/browser-dash/srf1hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Srf 2 🇨🇭
+https://viamotionhsi.netplus.ch/live/eds/srf2hd/browser-dash/srf2hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Srf info 🇨🇭
+https://viamotionhsi.netplus.ch/live/eds/srfinfo/browser-dash/srfinfo.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Rtl 🇩🇪
+https://viamotionhsi.netplus.ch/live/eds/rtl/browser-dash/rtl.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",6ter 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/6ter/browser-dash/6ter.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",AB1 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/ab1/browser-dash/ab1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Canal+ Clair 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/canalplusclair/browser-dash/canalplusclair.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",C8 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/d8/browser-dash/d8.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",CSTAR 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/d17/browser-dash/d17.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",France 2 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/france2hd/browser-dash/france2hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",France 3 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/france3hd/browser-dash/france3hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",France 4 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/france4hd/browser-dash/france4hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",France 5 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/france5hd/browser-dash/france5hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",L'Équipe 21 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-dash/lequipe21.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",M6 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/m6hd/browser-dash/m6hd.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",NRJ 12 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/nrj12/browser-dash/nrj12.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",TMC 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/tmc/browser-dash/tmc.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",W9 🇫🇷
+https://viamotionhsi.netplus.ch/live/eds/w9/browser-dash/w9.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",6ter 🇫🇷
+https://origin-caf900c010ea8046.live.6cloud.fr/out/v1/29c7a579af3348b48230f76cd75699a5/dash_short_cenc10_6ter_hd_index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",W9 🇫🇷
+https://origin-caf900c010ea8046.live.6cloud.fr/out/v1/fe03c8da4a9c477da026d2b79a70195b/dash_short_cenc10_w9_hd_index.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",RTÈ One 🇮🇪
+https://live.rte.ie/live/a/channel1/channel1.isml/channel1.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",RTÈ Two 🇮🇪
+https://live.rte.ie/live/a/channel2/channel2.isml/channel2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",RTÈ News 🇮🇪
+https://live.rte.ie/live/a/channel3/channel3.isml/channel3.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Canale 5 🇮🇹
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Canale 5 🇮🇹
+https://live3dvbi.msf.cdn.mediaset.net/live/dash-playready-mpx-C5-ll.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Cine34 🇮🇹
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-u4/u4-dash-widevine.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",20 🇮🇹
+https://live3dvbi.msf.cdn.mediaset.net/live/dash-playready-mpx-LB-ll.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Rete 4 🇮🇹
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-r4/r4-dash-widevine.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Italia 1 🇮🇹
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Iris 🇮🇹
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-ki/ki-dash-widevine.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",La 5 🇮🇹
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-ka/ka-dash-widevine.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",TGCOM24 🇮🇹
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-kf/kf-dash-widevine.isml/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",RTV SAN MARINO 🇸🇲
+https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch01/_definst_/smil:ch-01.smil/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",RTV SAN MARINO SPORT 🇸🇲
+https://d2hrvno5bw6tg2.cloudfront.net/smrtv-ch02/_definst_/smil:ch-02.smil/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",4E 🇬🇧
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",4 Film 🇬🇧
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(f4)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",4seven 🇬🇧
+https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/PDbMv76/bbcone.png" group-title="Europe 🌍",BBC 1 🇬🇧
+https://nlziet-live.akamaized.net/L22/6e958e41/3e8eb32a.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/mJ9bXnS/bbc2.png" group-title="Europe 🌍",BBC 2 🇬🇧
+https://nlziet-live.akamaized.net/L3/75825848/a684e34a.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/8j9pdy4/bbc3.png" group-title="Europe 🌍",BBC 3 🇬🇧
+https://nlziet-live.akamaized.net/L12/4891aa65/2c23ee3a.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3phgHFg/bbc4.png" group-title="Europe 🌍",BBC 4 🇬🇧
+https://nlziet-live.akamaized.net/L24/b7d8aaf5/cfe54783.isml/.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",BBC2 🇬🇧
+https://cachehsi1a.netplus.ch/live/eds/bbc2/browser-dash/bbc2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",Channel 4 🇬🇧
+https://cachehsi1a.netplus.ch/live/eds/channel4/browser-dash/channel4.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",More 4 🇬🇧
+https://cachehsi1a.netplus.ch/live/eds/more4/browser-dash/more4.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",itv2 🇬🇧
+https://viamotionhsi.netplus.ch/live/eds/itv2/browser-dash/itv2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M6sxvYN/eulabel.png" group-title="Europe 🌍",itv4 🇬🇧
+https://viamotionhsi.netplus.ch/live/eds/itv4/browser-dash/itv4.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/LnBZPBL/voiceofpalestine.png" group-title="Palestine 🇵🇸",Voice Of Palestine 🇵🇸
+https://pbc.furrera.ps/PalLive/VOPTV/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/7tFY7tC/rtbaneka.png" group-title="Brunei 🇧🇳",RTB ANEKA 🇧🇳
+https://d1211whpimeups.cloudfront.net/smil:rtb2/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/cgQ39qT/rtbgolive.png" group-title="Brunei 🇧🇳",RTB GOLIVE 🇧🇳
+https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/PW2CnHH/rtbsukma.png" group-title="Brunei 🇧🇳",RTB SUKMAINDERA 🇧🇳 🇧🇳
+https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nkHFVKP/8tv.png" group-title="Malaysia 🇲🇾",8TV 🇲🇾
+https://unifi-live01.secureswiftcontent.com/UnifiHD/live08.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/L5xTZgk/asawani.png" group-title="Malaysia 🇲🇾",AWANI 🇲🇾
+https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/4KB7QbW/beritartm.png" group-title="Malaysia 🇲🇾",BERITA RTM 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd?id=5
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JQL4v0H/duniasinema.png" group-title="Malaysia 🇲🇾",DUNIA SINEMA 🇲🇾
+https://unifi-live01.secureswiftcontent.com/UnifiHD/live27-1080FHD.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/JQL4v0H/duniasinema.png" group-title="Malaysia 🇲🇾",DUNIA SINEMA. 🇲🇾
+https://unifi-live05.secureswiftcontent.com/UnifiHD/live27.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/GVBL3s9/okey.png" group-title="Malaysia 🇲🇾",OKEY 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:okey/manifest.mpd?id=3
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/89bz1kC/rtmparlimen.png" group-title="Malaysia 🇲🇾",PARLIMEN RAKYAT 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:rakyat/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/89bz1kC/rtmparlimen.png" group-title="Malaysia 🇲🇾",PARLIMEN NEGARA 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:negara/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nMqF13L/rtmasean.png" group-title="Malaysia 🇲🇾",RTM ASEAN 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/event/smil:event1/playlist.m3u8?id=16
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/HxSsNcP/salam.png" group-title="Malaysia 🇲🇾",SALAM HD 🇲🇾
+https://unifi-live01.secureswiftcontent.com/UnifiHD/live32.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/jGgd4vB/selangortv.pnghttps://i.ibb.co.com/Hpc62Rw/sukanrtm.png" group-title="Malaysia 🇲🇾Malaysia 🇲🇾",SELANGOR TV 🇲🇾SUKAN RTM 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/manifest.mpd?id=4
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pKh4Vwb/tv1.png" group-title="Malaysia 🇲🇾",TV1 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd?id=1
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/YN1sXRH/tv2.png" group-title="Malaysia 🇲🇾",TV2 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/manifest.mpd?id=2
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/nRsr47w/tv6.png" group-title="Malaysia 🇲🇾",TV6 🇲🇾
+https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/manifest.mpd?id=6
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VVknd23/tv9.png" group-title="Malaysia 🇲🇾",TV9 🇲🇾
+https://unifi-live01.secureswiftcontent.com/UnifiHD/live09.mpd
+#EXTINF:-1 group-title="Malaysia 🇲🇾",TVS+ 🇲🇾
+https://stream2.smg.my/live/tvsplus.m3u8
+#EXTINF:-1 group-title="Malaysia 🇲🇾",Travel & Taste 🇲🇾
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd
+#EXTINF:-1 group-title="Malaysia 🇲🇾",Drama Hebat 🇲🇾
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_1/dash.mpd
+#EXTINF:-1 group-title="Malaysia 🇲🇾",Drama Hotpot 🇲🇾
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd
+#EXTINF:-1 group-title="Malaysia 🇲🇾",Filem Mantap 🇲🇾
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_2/dash.mpd
+#EXTINF:-1 group-title="Malaysia 🇲🇾",Lawak Sentral 🇲🇾
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_3/dash.mpd
+#EXTINF:-1 group-title="Malaysia 🇲🇾",Oh My Ceria! 🇲🇾
+https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_7/dash.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/RCS6JWF/cna.png" group-title="Singapore 🇸🇬",CNA 🇸🇬
+https://tglmp03.akamaized.net/out/v1/43856347987b4da3890360b0d18b5dc5/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pj0SBWf/m5.png" group-title="Singapore 🇸🇬",Channel 5 🇸🇬
+https://rest-as.ott.kaltura.com/api_v3/service/assetFile/action/playManifest/partnerId/147/assetId/316288/assetType/media/assetFileId/5754116/contextType/PLAYBACK/isAltUrl/False/a.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/pj0SBWf/m5.png" group-title="Singapore 🇸🇬",Channel 5 🇸🇬
+https://tglmp02.akamaized.net/out/v1/8c503a6966554d439035588f10505eee/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VQ1vCzC/m8.png" group-title="Singapore 🇸🇬",Channel 8 🇸🇬
+https://rest-as.ott.kaltura.com/api_v3/service/assetFile/action/playManifest/partnerId/147/assetId/260581/assetType/media/assetFileId/5754124/contextType/PLAYBACK/isAltUrl/False/a.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zZL6Y7V/mchannelu.png" group-title="Singapore 🇸🇬",Channel U 🇸🇬
+https://rest-as.ott.kaltura.com/api_v3/service/assetFile/action/playManifest/partnerId/147/assetId/330332/assetType/media/assetFileId/5754157/contextType/PLAYBACK/isAltUrl/False/a.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/KLfmfq7/msuria.png" group-title="Singapore 🇸🇬",Channel Suria 🇸🇬
+https://d19h5fcpqoh625.cloudfront.net/out/v1/00ac947de8174a54bd0f52226115d1db/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/YR4kxxX/mvasantham.png" group-title="Singapore 🇸🇬",Channel Vasantham 🇸🇬
+https://rest-as.ott.kaltura.com/api_v3/service/assetFile/action/playManifest/partnerId/147/assetId/237653/assetType/media/assetFileId/5754108/contextType/PLAYBACK/isAltUrl/False/a.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/dbRJFB3/mlive1.png" group-title="Singapore 🇸🇬",M LIVE 1 🇸🇬
+https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9GmV2fF/mlive2.png" group-title="Singapore 🇸🇬",M LIVE 2 🇸🇬
+https://rest-as.ott.kaltura.com/api_v3/service/assetFile/action/playManifest/partnerId/147/assetId/232439/assetType/media/assetFileId/2808449/contextType/PLAYBACK/isAltUrl/False/a.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/9GmV2fF/mlive2.png" group-title="Singapore 🇸🇬",M LIVE 2 🇸🇬
+https://tglmp02.akamaized.net/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/3FhLthP/mlive5.png" group-title="Singapore 🇸🇬",M LIVE 5 🇸🇬
+https://tglmp04.akamaized.net/out/v1/a8aad32fefc2454f81a9998934b2a93f/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/xSQQ81r/mlive6.png" group-title="Singapore 🇸🇬",M LIVE 6 🇸🇬
+https://tglmp02.akamaized.net/out/v1/cc0fc82e76cb4e0093e81695284af443/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/J7nxg09/mwspl01.png" group-title="Singapore 🇸🇬",M LIVE SPL 01 🇸🇬
+https://tglmp04.akamaized.net/out/v1/6ec3ff8c3b5649249f9c8a6e2651195a/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/vHM6GF8/mwspl02.png" group-title="Singapore 🇸🇬",M LIVE SPL 02 🇸🇬
+https://tglmp02.akamaized.net/out/v1/06bffdc183074130a6faf73d04502eaa/manifest.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M59Xq8f/mcrop.png" group-title="Singapore 🇸🇬",Mediacorp Entertainment English 🇸🇬
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mediacorp-entertainment-english/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M59Xq8f/mcrop.png" group-title="Singapore 🇸🇬",Mediacorp Entertainment Tamil 🇸🇬
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mediacorp-entertainment-tamil/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/M59Xq8f/mcrop.png" group-title="Singapore 🇸🇬",Mediacorp Entertainment China 🇸🇬
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/mediacorp-entertainment-chinese/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/TL1wxNY/amarintv.png" group-title="Thailand 🇹🇭",AMARIN TV 5 🇹🇭
+https://cnt1-streamer4.cdn.3bbtv.com:8443/3bb/live/34/34.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/VwkchB1/mcot.png" group-title="Thailand 🇹🇭",MCOT 30 🇹🇭
+https://live-org-01-cdn.mcot.net/mcothd1080p_edge/smil:mcothd1080p.smil/playlist.m3u8
+#EXTINF:-1 group-title="Thailand 🇹🇭",MONO 29 🇹🇭
+https://edge2-bkk.3bb.co.th:9443/Mono29LivexDRM/mono29DRM_1080TH.stream/manifest.mpd
+#EXTINF:-1 group-title="Thailand 🇹🇭",MONO 29 🇹🇭
+https://edge2-bkk.3bb.co.th:9443/Mono29LivexDRM/mono29DRM_1080EN.stream/manifest.mpd
+#EXTINF:-1 group-title="Thailand 🇹🇭",MONO 29 🇹🇭
+https://cnt1-streamer17.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/FgCJ1F7/nbt2th.png" group-title="Thailand 🇹🇭",NBT 2 🇹🇭
+https://cnt1-streamer12.cdn.3bbtv.com:8443/3bb/live/2/2.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/FgCJ1F7/nbt2th.pnghttps://i.ibb.co.com/fDkdzks/pptv36.png" group-title="Thailand 🇹🇭Thailand 🇹🇭",NBT 2 🇹🇭PPTV 36 🇹🇭
+https://cnt1-streamer15.cdn.3bbtv.com:8443/3bb/live/36/36.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/fDkdzks/pptv36.pnghttps://i.ibb.co.com/H2hKM44/thaipbs.png" group-title="Thailand 🇹🇭Thailand 🇹🇭",PPTV 36 🇹🇭THAI PBS 🇹🇭
+https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Dw2H3Xm/thairath32.png" group-title="Thailand 🇹🇭",THAIRATH 32 🇹🇭
+https://cnt1-streamer19.cdn.3bbtv.com:8443/3bb/live/32/32.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/Dw2H3Xm/thairath32.pnghttps://i.ibb.co.com/P49WrDX/true4u24.png" group-title="Thailand 🇹🇭Thailand 🇹🇭",THAIRATH 32 🇹🇭TRUE4U 🇹🇭
+https://cnt1-streamer1.cdn.3bbtv.com:8443/3bb/live/24/24.mpd
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/zJ27CHf/ch5th.png" group-title="Thailand 🇹🇭",TV5 🇹🇭
+https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",NOL KM JOGJA
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewNolKilo.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",SIMPANG NOL KM
+https://cctvjss.jogjakota.go.id/atcs/ATCS_kmnol.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",NOL KM - TIMUR
+https://cctvjss.jogjakota.go.id/malioboro/NolKm_Timur.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",NOL KM - UTARA
+https://cctvjss.jogjakota.go.id/malioboro/NolKm_Utara.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",NOL KM - GD. AGUNG
+https://cctvjss.jogjakota.go.id/malioboro/NolKm_GdAgung.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",ALUN-ALUN KIDUL
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewAlunAlunKidul.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewMalioboro.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO_SIMPANG_REKSOBAYAN
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_24_Simpang_Reksobayan.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO_PASAR_BERINGHARJO
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_30_Pasar_Beringharjo.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO_GUNUNGMAS
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_13_Gunungmas.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO PLAZA
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewDepanMall.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO_MALL_SELATAN
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_7_Mall_Selatan.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO_MALL_UTARA
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_6_Mall_Utara.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO_PERWAKILAN
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_5_Perwakilan.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",MALIOBORO_UTARA_INNA_MALIOBORO
+https://cctvjss.jogjakota.go.id/malioboro/Malioboro_21_Utara_Inna_Malioboro.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",PASAR BERINGHARJO
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewDepanBeringharjo.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",SIMPANG TUGU JOGJA
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewSimpangTugu.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",CANDI PRAMBANAN
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewCandiPrambanan.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",CANDI RATU BOKO
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewCandiBoko.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",TEBING BREKSI
+https://mam.jogjaprov.go.id:1937/cctv-public/ViewBreksi.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",SIMPANG IBU RUSWO
+https://cctvjss.jogjakota.go.id/atcs/ATCS_Ibu_Ruswo.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",Pos Polisi Jombor
+https://mam.jogjaprov.go.id:1937/cctv-kominfosleman/PosPolisi_Jombor.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",Fly Over Jombor Utara
+https://mam.jogjaprov.go.id:1937/cctv-kominfosleman/FlyOver_JomborUtara.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",Fly Over Jombor Timur
+https://mam.jogjaprov.go.id:1937/cctv-kominfosleman/FlyOver_JomborTimur.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV YOGYAKARTA📷",Fly Over Jombor Barat
+https://mam.jogjaprov.go.id:1937/cctv-kominfosleman/FlyOver_JomborBarat.stream/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Cikupa entrance
+https://pantau.margamandala.co.id:3443/cikupa/entrance/entrance.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Serang Timur entrance
+https://pantau.margamandala.co.id:3443/sertim/entrance/entrance.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Serang Timur Exit
+https://pantau.margamandala.co.id:3443/sertim/exit/exit.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Cilegon Timur Exit
+https://pantau.margamandala.co.id:3443/ciltim/exit/exit.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Pel. Merak Dermaga 1-2
+https://mitradarat-vidstream.kemenhub.go.id/stream/MERXDERMAGA12/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Pel. Merak Dermaga 2
+https://mitradarat-vidstream.kemenhub.go.id/stream/LPSMRKCCTVLPSMERAKTHERMAL/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Pel. Merak Dermaga 3-4
+https://mitradarat-vidstream.kemenhub.go.id/stream/MERXDERMAGA34/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Pel. Merak view D. Executive
+https://mitradarat-vidstream.kemenhub.go.id/stream/LPSMRKCCTVLPSMERAK/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Pel. Bakauheni
+https://mitradarat-vidstream.kemenhub.go.id/stream/LPBKHNCCTVLPSBAKAUHENI/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Terminal Rajabasa 1
+https://rtsp.itn.net.id/play/hls/95f5a70f-39ab-4977-a148-9ef25ec1dc95/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Terminal Rajabasa 2
+https://rtsp.itn.net.id/play/hls/516c356b-21a4-4613-adc8-6920f63ba755/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",Bundaran Raden Intan
+https://rtsp.itn.net.id/play/hls/3e9ceb05-e35f-4ef5-b3ec-293201d9de22/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co.com/R6cFbjB/cctepe.webp" group-title="CCTV",St.Tanjung Karang
+https://rtsp.itn.net.id/play/hls/5a39939e-bce5-42d2-8c79-5ad02b3f9710/index.m3u8
